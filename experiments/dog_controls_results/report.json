@@ -1,0 +1,5851 @@
+[
+  {
+    "condition": {
+      "id": "identity",
+      "family": "identity"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "identity",
+    "model_label": "animal_fit1500 / identity",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 3.516703010277424,
+      "root_percent_extent": 3.84219690183912,
+      "world_percent_extent": 6.223403915059056
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 0.0,
+      "root_percent_extent": 0.0,
+      "world_percent_extent": 0.0
+    },
+    "root_change_from_baseline_percent_extent": 0.0,
+    "parity": {},
+    "max_bone_length_error": 5.273559366969494e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.13039529880673442,
+        "mean_positive_depth": 0.03521583711872027,
+        "mean_clipped_depth_all_samples": 0.0029535863389894414,
+        "fraction_below_tolerance": 0.07741935483870968
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.014291043546781533,
+        "mean_positive_depth": 0.005456990009468361,
+        "mean_clipped_depth_all_samples": 0.000272849500473418,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 1.641234975480188e-06,
+      "retargeted": 1.632960005437667e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "legs_080",
+      "family": "proportions",
+      "group": "legs",
+      "factor": 0.8
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "legs 080",
+    "model_label": "animal_fit1500 / legs_080",
+    "note": "No training/contact correction. rotation-copy diagnostic, NOT physical retargeting GT",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "rotation-copy diagnostic, NOT physical retargeting GT",
+    "reference_error": {
+      "pose_percent_extent": 4.524077238490626,
+      "root_percent_extent": 5.066674377923378,
+      "world_percent_extent": 7.988838884818885
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 2.486404311503186,
+      "root_percent_extent": 2.2778894010960107,
+      "world_percent_extent": 3.8858934125628246
+    },
+    "root_change_from_baseline_percent_extent": 2.2778894010960107,
+    "parity": {},
+    "max_bone_length_error": 5.551115123125783e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.08593130902049065,
+        "mean_positive_depth": 0.04875189526505149,
+        "mean_clipped_depth_all_samples": 0.0004717925348230789,
+        "fraction_below_tolerance": 0.008064516129032258
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.0,
+        "mean_positive_depth": 0.0,
+        "mean_clipped_depth_all_samples": 0.0,
+        "fraction_below_tolerance": 0.0
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 1.5315653502656623e-06,
+      "retargeted": 1.5169530520608987e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "legs_090",
+      "family": "proportions",
+      "group": "legs",
+      "factor": 0.9
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "legs 090",
+    "model_label": "animal_fit1500 / legs_090",
+    "note": "No training/contact correction. rotation-copy diagnostic, NOT physical retargeting GT",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "rotation-copy diagnostic, NOT physical retargeting GT",
+    "reference_error": {
+      "pose_percent_extent": 3.8379035000923674,
+      "root_percent_extent": 4.253848401620983,
+      "world_percent_extent": 6.813867228690127
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 1.327601330699403,
+      "root_percent_extent": 1.1258917489687665,
+      "world_percent_extent": 2.01259974884013
+    },
+    "root_change_from_baseline_percent_extent": 1.1258917489687665,
+    "parity": {},
+    "max_bone_length_error": 5.551115123125783e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.11886039798402562,
+        "mean_positive_depth": 0.02958530216785914,
+        "mean_clipped_depth_all_samples": 0.001002082815362971,
+        "fraction_below_tolerance": 0.02903225806451613
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.0,
+        "mean_positive_depth": 0.0,
+        "mean_clipped_depth_all_samples": 0.0,
+        "fraction_below_tolerance": 0.0
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 1.8270018378174768e-06,
+      "retargeted": 2.0337692712146804e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "legs_110",
+      "family": "proportions",
+      "group": "legs",
+      "factor": 1.1
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "legs 110",
+    "model_label": "animal_fit1500 / legs_110",
+    "note": "No training/contact correction. rotation-copy diagnostic, NOT physical retargeting GT",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "rotation-copy diagnostic, NOT physical retargeting GT",
+    "reference_error": {
+      "pose_percent_extent": 4.343992594718517,
+      "root_percent_extent": 4.327653965662914,
+      "world_percent_extent": 7.121560879963352
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 1.4855235399152604,
+      "root_percent_extent": 1.1162297533721017,
+      "world_percent_extent": 2.158339207320833
+    },
+    "root_change_from_baseline_percent_extent": 1.1162297533721017,
+    "parity": {},
+    "max_bone_length_error": 5.551115123125783e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.13033243329614497,
+        "mean_positive_depth": 0.0434043665917558,
+        "mean_clipped_depth_all_samples": 0.007350739503442514,
+        "fraction_below_tolerance": 0.15806451612903225
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.053808285630263235,
+        "mean_positive_depth": 0.03110007413185511,
+        "mean_clipped_depth_all_samples": 0.004113235610987289,
+        "fraction_below_tolerance": 0.12258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 1.7465393282733999e-06,
+      "retargeted": 1.8138697974734441e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "legs_120",
+      "family": "proportions",
+      "group": "legs",
+      "factor": 1.2
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "legs 120",
+    "model_label": "animal_fit1500 / legs_120",
+    "note": "No training/contact correction. rotation-copy diagnostic, NOT physical retargeting GT",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "rotation-copy diagnostic, NOT physical retargeting GT",
+    "reference_error": {
+      "pose_percent_extent": 5.709021920505651,
+      "root_percent_extent": 5.179765154285252,
+      "world_percent_extent": 8.785685264303918
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 3.072736316101812,
+      "root_percent_extent": 2.217694372998823,
+      "world_percent_extent": 4.397661467215484
+    },
+    "root_change_from_baseline_percent_extent": 2.217694372998823,
+    "parity": {},
+    "max_bone_length_error": 6.661338147750939e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.17050444990264413,
+        "mean_positive_depth": 0.05599809546591708,
+        "mean_clipped_depth_all_samples": 0.015896233551615176,
+        "fraction_below_tolerance": 0.2725806451612903
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.09666162486751359,
+        "mean_positive_depth": 0.043086301163105786,
+        "mean_clipped_depth_all_samples": 0.010980057393178576,
+        "fraction_below_tolerance": 0.23225806451612904
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 1.750152493151802e-06,
+      "retargeted": 1.7204312516838627e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "trunk_080",
+      "family": "proportions",
+      "group": "trunk",
+      "factor": 0.8
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "trunk 080",
+    "model_label": "animal_fit1500 / trunk_080",
+    "note": "No training/contact correction. rotation-copy diagnostic, NOT physical retargeting GT",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "rotation-copy diagnostic, NOT physical retargeting GT",
+    "reference_error": {
+      "pose_percent_extent": 3.9356793662566174,
+      "root_percent_extent": 5.395109935825051,
+      "world_percent_extent": 7.789783009932746
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 1.245043120272219,
+      "root_percent_extent": 2.6369738744175852,
+      "world_percent_extent": 3.1095823079264755
+    },
+    "root_change_from_baseline_percent_extent": 2.6369738744175852,
+    "parity": {},
+    "max_bone_length_error": 6.38378239159465e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.13852852362624632,
+        "mean_positive_depth": 0.03261781394436045,
+        "mean_clipped_depth_all_samples": 0.002472640734491841,
+        "fraction_below_tolerance": 0.05967741935483871
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.00324368247835901,
+        "mean_positive_depth": 0.00324368247835901,
+        "mean_clipped_depth_all_samples": 5.231745932837113e-06,
+        "fraction_below_tolerance": 0.0
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 1.5840413567502765e-06,
+      "retargeted": 1.6427508748861896e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "trunk_090",
+      "family": "proportions",
+      "group": "trunk",
+      "factor": 0.9
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "trunk 090",
+    "model_label": "animal_fit1500 / trunk_090",
+    "note": "No training/contact correction. rotation-copy diagnostic, NOT physical retargeting GT",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "rotation-copy diagnostic, NOT physical retargeting GT",
+    "reference_error": {
+      "pose_percent_extent": 3.6280891181343953,
+      "root_percent_extent": 4.361099024375799,
+      "world_percent_extent": 6.739007205988775
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 0.6218266778280651,
+      "root_percent_extent": 1.2755664412717802,
+      "world_percent_extent": 1.5208696167399989
+    },
+    "root_change_from_baseline_percent_extent": 1.2755664412717802,
+    "parity": {},
+    "max_bone_length_error": 4.996003610813204e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.1366023734418051,
+        "mean_positive_depth": 0.036160442362285564,
+        "mean_clipped_depth_all_samples": 0.0027411948242377767,
+        "fraction_below_tolerance": 0.06935483870967742
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.005966544846778353,
+        "mean_positive_depth": 0.0032866343684649878,
+        "mean_clipped_depth_all_samples": 4.240818539954823e-05,
+        "fraction_below_tolerance": 0.0016129032258064516
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 1.975683241894899e-06,
+      "retargeted": 1.984332719473514e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "trunk_110",
+      "family": "proportions",
+      "group": "trunk",
+      "factor": 1.1
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "trunk 110",
+    "model_label": "animal_fit1500 / trunk_110",
+    "note": "No training/contact correction. rotation-copy diagnostic, NOT physical retargeting GT",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "rotation-copy diagnostic, NOT physical retargeting GT",
+    "reference_error": {
+      "pose_percent_extent": 3.683069682238094,
+      "root_percent_extent": 4.386343601598506,
+      "world_percent_extent": 6.5519349187054665
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 0.6293673520404435,
+      "root_percent_extent": 1.2368215977309702,
+      "world_percent_extent": 1.5220348796164056
+    },
+    "root_change_from_baseline_percent_extent": 1.2368215977309702,
+    "parity": {},
+    "max_bone_length_error": 6.106226635438361e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.12153530339965532,
+        "mean_positive_depth": 0.033398616900945796,
+        "mean_clipped_depth_all_samples": 0.0031782554792835513,
+        "fraction_below_tolerance": 0.07903225806451612
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.025406699722502944,
+        "mean_positive_depth": 0.010695110187228199,
+        "mean_clipped_depth_all_samples": 0.0007935081751814471,
+        "fraction_below_tolerance": 0.05967741935483871
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 1.9789665275382617e-06,
+      "retargeted": 1.9626164915464983e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "trunk_120",
+      "family": "proportions",
+      "group": "trunk",
+      "factor": 1.2
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "trunk 120",
+    "model_label": "animal_fit1500 / trunk_120",
+    "note": "No training/contact correction. rotation-copy diagnostic, NOT physical retargeting GT",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "rotation-copy diagnostic, NOT physical retargeting GT",
+    "reference_error": {
+      "pose_percent_extent": 4.054207909283335,
+      "root_percent_extent": 5.324679673735138,
+      "world_percent_extent": 7.459666524729495
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 1.2930347866884144,
+      "root_percent_extent": 2.4411539854593114,
+      "world_percent_extent": 3.0931156907553716
+    },
+    "root_change_from_baseline_percent_extent": 2.4411539854593114,
+    "parity": {},
+    "max_bone_length_error": 7.216449660063518e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.10299020284651808,
+        "mean_positive_depth": 0.035499872879645046,
+        "mean_clipped_depth_all_samples": 0.0034927294284812062,
+        "fraction_below_tolerance": 0.09032258064516129
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.03652233187829581,
+        "mean_positive_depth": 0.016769943228706466,
+        "mean_clipped_depth_all_samples": 0.0014065113675689291,
+        "fraction_below_tolerance": 0.07258064516129033
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 1.5840413567502765e-06,
+      "retargeted": 1.6309402068870327e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "gauge_05_source",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 5,
+      "side": "source"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "gauge 05 source",
+    "model_label": "animal_fit1500 / gauge_05_source",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 3.7204962234179417,
+      "root_percent_extent": 4.700852475918702,
+      "world_percent_extent": 6.979656615370355
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 0.9282800893303464,
+      "root_percent_extent": 1.7943524218044142,
+      "world_percent_extent": 2.1067540196327403
+    },
+    "root_change_from_baseline_percent_extent": 1.7943524218044142,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 6.106226635438361e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.12554522605226523,
+        "mean_positive_depth": 0.02976559948425818,
+        "mean_clipped_depth_all_samples": 0.0025444786655898126,
+        "fraction_below_tolerance": 0.06612903225806452
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.014291043546781533,
+        "mean_positive_depth": 0.005456990009468361,
+        "mean_clipped_depth_all_samples": 0.000272849500473418,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 2.62513693360944e-06,
+      "target_reference": 1.641234975480188e-06,
+      "retargeted": 1.512142906889835e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "gauge_05_target",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 5,
+      "side": "target"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "gauge 05 target",
+    "model_label": "animal_fit1500 / gauge_05_target",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 4.248440148487808,
+      "root_percent_extent": 4.2021882821054595,
+      "world_percent_extent": 7.013184445223133
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 1.9808324336076935,
+      "root_percent_extent": 0.9567129873302461,
+      "world_percent_extent": 2.362353295371308
+    },
+    "root_change_from_baseline_percent_extent": 0.9567129873302461,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 5.551115123125783e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.1273982023500039,
+        "mean_positive_depth": 0.03865211834561503,
+        "mean_clipped_depth_all_samples": 0.0023690008018280185,
+        "fraction_below_tolerance": 0.056451612903225805
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.014291067566710301,
+        "mean_positive_depth": 0.00545699798854713,
+        "mean_clipped_depth_all_samples": 0.00027284989942735646,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 2.62513693360944e-06,
+      "retargeted": 2.101019741296284e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "gauge_05_both",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 5,
+      "side": "both"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "gauge 05 both",
+    "model_label": "animal_fit1500 / gauge_05_both",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 4.537264688883217,
+      "root_percent_extent": 5.0303078807675785,
+      "world_percent_extent": 7.705192426033359
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 2.4910808752949976,
+      "root_percent_extent": 2.2243597012289245,
+      "world_percent_extent": 3.3591552880301907
+    },
+    "root_change_from_baseline_percent_extent": 2.2243597012289245,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 5.828670879282072e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.12165894181358053,
+        "mean_positive_depth": 0.033730909725446026,
+        "mean_clipped_depth_all_samples": 0.0020673783380112084,
+        "fraction_below_tolerance": 0.05
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.014291067566710301,
+        "mean_positive_depth": 0.00545699798854713,
+        "mean_clipped_depth_all_samples": 0.00027284989942735646,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 2.62513693360944e-06,
+      "target_reference": 2.62513693360944e-06,
+      "retargeted": 2.530771451958458e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "gauge_15_source",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 15,
+      "side": "source"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "gauge 15 source",
+    "model_label": "animal_fit1500 / gauge_15_source",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 4.609404987857076,
+      "root_percent_extent": 7.637454259478623,
+      "world_percent_extent": 9.917553937010037
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 2.537285307346789,
+      "root_percent_extent": 5.327032444459172,
+      "world_percent_extent": 6.201626933924404
+    },
+    "root_change_from_baseline_percent_extent": 5.327032444459172,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 5.828670879282072e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.12178316471007603,
+        "mean_positive_depth": 0.029981802441639394,
+        "mean_clipped_depth_all_samples": 0.002176098564312537,
+        "fraction_below_tolerance": 0.06451612903225806
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.014291043546781533,
+        "mean_positive_depth": 0.005456990009468361,
+        "mean_clipped_depth_all_samples": 0.000272849500473418,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 2.8985296234296243e-06,
+      "target_reference": 1.641234975480188e-06,
+      "retargeted": 1.6825418356347654e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "gauge_15_target",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 15,
+      "side": "target"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "gauge 15 target",
+    "model_label": "animal_fit1500 / gauge_15_target",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 7.1290607334549225,
+      "root_percent_extent": 5.927747635344973,
+      "world_percent_extent": 10.260333020775718
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 5.843579367579086,
+      "root_percent_extent": 3.0205710833676482,
+      "world_percent_extent": 6.887034185184419
+    },
+    "root_change_from_baseline_percent_extent": 3.0205710833676482,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 5.551115123125783e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.11943358963024983,
+        "mean_positive_depth": 0.026536657069900927,
+        "mean_clipped_depth_all_samples": 0.002011649810137651,
+        "fraction_below_tolerance": 0.06612903225806452
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.01429106756671044,
+        "mean_positive_depth": 0.005456997988547063,
+        "mean_clipped_depth_all_samples": 0.00027284989942735305,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 2.8985296234296243e-06,
+      "retargeted": 1.9907377195593767e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "gauge_15_both",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 15,
+      "side": "both"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "gauge 15 both",
+    "model_label": "animal_fit1500 / gauge_15_both",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 7.861260972471577,
+      "root_percent_extent": 9.306042791575615,
+      "world_percent_extent": 12.503170900816087
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 6.809111732256381,
+      "root_percent_extent": 7.033027511193495,
+      "world_percent_extent": 9.309587520553904
+    },
+    "root_change_from_baseline_percent_extent": 7.033027511193495,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 5.551115123125783e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.12045486994548155,
+        "mean_positive_depth": 0.02533549812963766,
+        "mean_clipped_depth_all_samples": 0.0017571393864103536,
+        "fraction_below_tolerance": 0.056451612903225805
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.01429106756671044,
+        "mean_positive_depth": 0.005456997988547063,
+        "mean_clipped_depth_all_samples": 0.00027284989942735305,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 2.8985296234296243e-06,
+      "target_reference": 2.8985296234296243e-06,
+      "retargeted": 1.8339988976379118e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "gauge_30_source",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 30,
+      "side": "source"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "gauge 30 source",
+    "model_label": "animal_fit1500 / gauge_30_source",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 7.083043336338444,
+      "root_percent_extent": 12.83780136563197,
+      "world_percent_extent": 15.689813749563642
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 5.652176230594472,
+      "root_percent_extent": 10.768526522152529,
+      "world_percent_extent": 12.748417160334387
+    },
+    "root_change_from_baseline_percent_extent": 10.768526522152529,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 5.551115123125783e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.07967521423268012,
+        "mean_positive_depth": 0.023470655479667417,
+        "mean_clipped_depth_all_samples": 0.0014763799414629505,
+        "fraction_below_tolerance": 0.05
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.014291043546781533,
+        "mean_positive_depth": 0.005456990009468361,
+        "mean_clipped_depth_all_samples": 0.000272849500473418,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 3.0096869361173617e-06,
+      "target_reference": 1.641234975480188e-06,
+      "retargeted": 1.8113509652195603e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "gauge_30_target",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 30,
+      "side": "target"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "gauge 30 target",
+    "model_label": "animal_fit1500 / gauge_30_target",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 14.208438197419484,
+      "root_percent_extent": 9.733674129924584,
+      "world_percent_extent": 17.562550058716397
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 13.529269742645083,
+      "root_percent_extent": 7.220096657839539,
+      "world_percent_extent": 15.052573256984646
+    },
+    "root_change_from_baseline_percent_extent": 7.220096657839539,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 6.106226635438361e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.12473863036643074,
+        "mean_positive_depth": 0.036030177388124446,
+        "mean_clipped_depth_all_samples": 0.000987924218706638,
+        "fraction_below_tolerance": 0.01935483870967742
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.014291067566710468,
+        "mean_positive_depth": 0.00545699798854692,
+        "mean_clipped_depth_all_samples": 0.00027284989942734595,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 3.0096869361173617e-06,
+      "retargeted": 3.1480595925614807e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "gauge_30_both",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 30,
+      "side": "both"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "gauge 30 both",
+    "model_label": "animal_fit1500 / gauge_30_both",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 15.297544651273911,
+      "root_percent_extent": 17.193676444729057,
+      "world_percent_extent": 21.790560614061516
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 14.855517755025536,
+      "root_percent_extent": 15.088060351597278,
+      "world_percent_extent": 19.24956951665835
+    },
+    "root_change_from_baseline_percent_extent": 15.088060351597278,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 5.551115123125783e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.04971896652306742,
+        "mean_positive_depth": 0.022940791534359798,
+        "mean_clipped_depth_all_samples": 0.0008140280867030899,
+        "fraction_below_tolerance": 0.02903225806451613
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.014291067566710468,
+        "mean_positive_depth": 0.00545699798854692,
+        "mean_clipped_depth_all_samples": 0.00027284989942734595,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 3.0096869361173617e-06,
+      "target_reference": 3.0096869361173617e-06,
+      "retargeted": 3.413068967894617e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": null
+  },
+  {
+    "condition": {
+      "id": "helper_root_source",
+      "family": "representation",
+      "kind": "root",
+      "side": "source"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "helper root source",
+    "model_label": "animal_fit1500 / helper_root_source",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 22,
+    "target_joints": 21,
+    "source_original_mapping": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 6.314193180325747,
+      "root_percent_extent": 21.077095946160917,
+      "world_percent_extent": 22.936344802898567
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 4.899261225573443,
+      "root_percent_extent": 18.837803293065086,
+      "world_percent_extent": 20.228379734681322
+    },
+    "root_change_from_baseline_percent_extent": 18.837803293065086,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 6.106226635438361e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.16555959925871933,
+        "mean_positive_depth": 0.04652061728253547,
+        "mean_clipped_depth_all_samples": 0.009679289724914638,
+        "fraction_below_tolerance": 0.1935483870967742
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.014291043546781533,
+        "mean_positive_depth": 0.005456990009468361,
+        "mean_clipped_depth_all_samples": 0.000272849500473418,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.5840413567502765e-06,
+      "target_reference": 1.641234975480188e-06,
+      "retargeted": 1.6415567705152512e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": "Identity helper prescribed in reference only; decoder is unconstrained"
+  },
+  {
+    "condition": {
+      "id": "helper_root_target",
+      "family": "representation",
+      "kind": "root",
+      "side": "target"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "helper root target",
+    "model_label": "animal_fit1500 / helper_root_target",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 22,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "target_names": [
+      "__fixed_root_helper__",
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 75.6190248095315,
+      "root_percent_extent": 4.976650857888307,
+      "world_percent_extent": 75.68719724639746
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 76.20922609197706,
+      "root_percent_extent": 2.1303891146945375,
+      "world_percent_extent": 76.19835152113292
+    },
+    "root_change_from_baseline_percent_extent": 2.1303891146945375,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 5.551115123125783e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.0,
+        "mean_positive_depth": 0.0,
+        "mean_clipped_depth_all_samples": 0.0,
+        "fraction_below_tolerance": 0.0
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.01429106756671008,
+        "mean_positive_depth": 0.005456997988547024,
+        "mean_clipped_depth_all_samples": 0.00027284989942735115,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 1.5840413567502765e-06,
+      "retargeted": 1.6542688969778396e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": "Identity helper prescribed in reference only; decoder is unconstrained"
+  },
+  {
+    "condition": {
+      "id": "helper_root_both",
+      "family": "representation",
+      "kind": "root",
+      "side": "both"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "helper root both",
+    "model_label": "animal_fit1500 / helper_root_both",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 22,
+    "target_joints": 22,
+    "source_original_mapping": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "target_original_mapping": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "target_names": [
+      "__fixed_root_helper__",
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 75.29261224698423,
+      "root_percent_extent": 19.72224971686749,
+      "world_percent_extent": 76.49531902135014
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 75.88703908058015,
+      "root_percent_extent": 17.460124710944413,
+      "world_percent_extent": 76.83855912480053
+    },
+    "root_change_from_baseline_percent_extent": 17.460124710944413,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 6.106226635438361e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.0,
+        "mean_positive_depth": 0.0,
+        "mean_clipped_depth_all_samples": 0.0,
+        "fraction_below_tolerance": 0.0
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.01429106756671008,
+        "mean_positive_depth": 0.005456997988547024,
+        "mean_clipped_depth_all_samples": 0.00027284989942735115,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.5840413567502765e-06,
+      "target_reference": 1.5840413567502765e-06,
+      "retargeted": 1.555741684811096e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": "Identity helper prescribed in reference only; decoder is unconstrained"
+  },
+  {
+    "condition": {
+      "id": "helper_spine_source",
+      "family": "representation",
+      "kind": "spine",
+      "side": "source"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "helper spine source",
+    "model_label": "animal_fit1500 / helper_spine_source",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 22,
+    "target_joints": 21,
+    "source_original_mapping": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 5.031066946035008,
+      "root_percent_extent": 7.529832261509779,
+      "world_percent_extent": 9.924986764046249
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 2.8461877535481586,
+      "root_percent_extent": 5.0431204721632605,
+      "world_percent_extent": 6.176336317482361
+    },
+    "root_change_from_baseline_percent_extent": 5.0431204721632605,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 5.828670879282072e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.11759320577439533,
+        "mean_positive_depth": 0.03563929533119815,
+        "mean_clipped_depth_all_samples": 0.002759171251447598,
+        "fraction_below_tolerance": 0.06935483870967742
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.014291043546781533,
+        "mean_positive_depth": 0.005456990009468361,
+        "mean_clipped_depth_all_samples": 0.000272849500473418,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 2.469448799224949e-06,
+      "target_reference": 1.641234975480188e-06,
+      "retargeted": 1.650504226624605e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": "Identity helper prescribed in reference only; decoder is unconstrained"
+  },
+  {
+    "condition": {
+      "id": "helper_spine_target",
+      "family": "representation",
+      "kind": "spine",
+      "side": "target"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "helper spine target",
+    "model_label": "animal_fit1500 / helper_spine_target",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 21,
+    "target_joints": 22,
+    "source_original_mapping": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "__fixed_spine_helper__",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 9.185979037364701,
+      "root_percent_extent": 4.213041150941974,
+      "world_percent_extent": 11.382126423505865
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 8.014269884132302,
+      "root_percent_extent": 1.0931221383332117,
+      "world_percent_extent": 8.209319828408113
+    },
+    "root_change_from_baseline_percent_extent": 1.0931221383332117,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 5.551115123125783e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.17804597589555696,
+        "mean_positive_depth": 0.0728455140436598,
+        "mean_clipped_depth_all_samples": 0.01022187051902968,
+        "fraction_below_tolerance": 0.12419354838709677
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.014291067566710024,
+        "mean_positive_depth": 0.005456997988547037,
+        "mean_clipped_depth_all_samples": 0.0002728498994273518,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 1.641234975480188e-06,
+      "target_reference": 2.469448799224949e-06,
+      "retargeted": 2.41886171981065e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": "Identity helper prescribed in reference only; decoder is unconstrained"
+  },
+  {
+    "condition": {
+      "id": "helper_spine_both",
+      "family": "representation",
+      "kind": "spine",
+      "side": "both"
+    },
+    "source_label": "Dog run (same world motion)",
+    "target_label": "helper spine both",
+    "model_label": "animal_fit1500 / helper_spine_both",
+    "note": "No training/contact correction. exact original physical world motion on original joints",
+    "frames": 155,
+    "fps": 59.999880000240005,
+    "source_joints": 22,
+    "target_joints": 22,
+    "source_original_mapping": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "target_original_mapping": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "target_names": [
+      "Hips",
+      "Spine",
+      "__fixed_spine_helper__",
+      "Spine1",
+      "Neck",
+      "Head",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "Tail",
+      "Tail1"
+    ],
+    "reference_kind": "exact original physical world motion on original joints",
+    "reference_error": {
+      "pose_percent_extent": 11.027110319743901,
+      "root_percent_extent": 7.711784373703045,
+      "world_percent_extent": 14.878838071882305
+    },
+    "deviation_from_baseline_or_rotation_transport": {
+      "pose_percent_extent": 10.041488517974633,
+      "root_percent_extent": 5.253687756415779,
+      "world_percent_extent": 12.272279116551575
+    },
+    "root_change_from_baseline_percent_extent": 5.253687756415779,
+    "parity": {
+      "transformed_original_joints_max_abs": 4.6255012531304374e-07
+    },
+    "max_bone_length_error": 5.273559366969494e-16,
+    "contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.17459668608221743,
+        "mean_positive_depth": 0.06473009531010622,
+        "mean_clipped_depth_all_samples": 0.012110792025761812,
+        "fraction_below_tolerance": 0.17903225806451614
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "reference_contacts": {
+      "status": "no_source_support",
+      "paw_names": [
+        "LeftHand",
+        "RightHand",
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "frames": 155,
+      "dt": 0.0166667,
+      "scale": 0.9999999999999999,
+      "ground_y": 0.059485273078440114,
+      "ground_reduction": "linear percentile 5 over flattened source time x four paw Y values",
+      "thresholds": {
+        "source_support_height": 0.029999999999999995,
+        "source_support_speed": 0.19999999999999998,
+        "penetration_tolerance": 0.004999999999999999
+      },
+      "contact_count_total": 0,
+      "contact_count_per_foot": {
+        "LeftHand": 0,
+        "RightHand": 0,
+        "LeftFoot": 0,
+        "RightFoot": 0
+      },
+      "target_horizontal_speed_on_source_contacts": {
+        "mean_percent_scale_per_s": null,
+        "p95_percent_scale_per_s": null
+      },
+      "target_horizontal_speed_per_foot": {
+        "LeftHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightHand": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "LeftFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        },
+        "RightFoot": {
+          "mean_percent_scale_per_s": null,
+          "p95_percent_scale_per_s": null
+        }
+      },
+      "penetration": {
+        "max_depth": 0.014291067566710024,
+        "mean_positive_depth": 0.005456997988547037,
+        "mean_clipped_depth_all_samples": 0.0002728498994273518,
+        "fraction_below_tolerance": 0.02258064516129032
+      },
+      "units": {
+        "ground_and_depth_and_height_and_scale": "input length units",
+        "dt": "seconds",
+        "source_support_speed_threshold": "input length units/second",
+        "target_horizontal_speed": "%scale/second",
+        "fraction": "0..1",
+        "contact_counts": "frame/paw pairs"
+      },
+      "assumptions": [
+        "Exact four dog21 paw names; no generic human-foot heuristic",
+        "Shared Y-up world frame, floor and length units; synchronized frames",
+        "Support is a source-derived geometric proxy, not ground-truth contact",
+        "These diagnostics do not establish naturalness or physical plausibility"
+      ]
+    },
+    "export_max_abs": {
+      "source_model_input": 2.469448799224949e-06,
+      "target_reference": 2.469448799224949e-06,
+      "retargeted": 2.442610221642383e-06
+    },
+    "normalization": "Source unit rest extent once; changed targets NOT renormalized",
+    "helper_constraint": "Identity helper prescribed in reference only; decoder is unconstrained"
+  }
+]

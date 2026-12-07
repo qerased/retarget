@@ -1,0 +1,14 @@
+{
+  "quaternion_norm_error": 1.3668943710243298e-07,
+  "matrix_orthogonality_error": 8.657000111211843e-07,
+  "matrix_determinant_error": 8.657628085551039e-07,
+  "gauge_world_error": {
+    "0": 4.6255012531304374e-07,
+    "5": 4.6255012531304374e-07,
+    "15": 4.6255012531304374e-07,
+    "30": 4.6255012531304374e-07
+  },
+  "initial_parity_tolerance": 2e-10,
+  "final_parity_tolerance": 2e-06,
+  "source_quaternions_not_modified": true
+}

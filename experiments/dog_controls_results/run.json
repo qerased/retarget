@@ -1,0 +1,336 @@
+{
+  "manifest": {
+    "source_file": "dog_run.bvh",
+    "source_sha256": "b7f7c3016f7751772ff8506cd877a1d042beac7edf4fa70c92051a90a1413a62",
+    "checkpoint_sha256": "37771d95f30c951ee6f6375cba296687a2cf7defe8581b947baf50af072ec6b5",
+    "checkpoint_description": "animal_fit1500; same known dog run; no new training",
+    "seed": 20261208,
+    "legs_edges": [
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftLeg",
+      "LeftFoot",
+      "RightLeg",
+      "RightFoot"
+    ],
+    "trunk_edges": [
+      "Spine1"
+    ],
+    "cases": [
+      {
+        "id": "identity",
+        "family": "identity"
+      },
+      {
+        "id": "legs_080",
+        "family": "proportions",
+        "group": "legs",
+        "factor": 0.8
+      },
+      {
+        "id": "legs_090",
+        "family": "proportions",
+        "group": "legs",
+        "factor": 0.9
+      },
+      {
+        "id": "legs_110",
+        "family": "proportions",
+        "group": "legs",
+        "factor": 1.1
+      },
+      {
+        "id": "legs_120",
+        "family": "proportions",
+        "group": "legs",
+        "factor": 1.2
+      },
+      {
+        "id": "trunk_080",
+        "family": "proportions",
+        "group": "trunk",
+        "factor": 0.8
+      },
+      {
+        "id": "trunk_090",
+        "family": "proportions",
+        "group": "trunk",
+        "factor": 0.9
+      },
+      {
+        "id": "trunk_110",
+        "family": "proportions",
+        "group": "trunk",
+        "factor": 1.1
+      },
+      {
+        "id": "trunk_120",
+        "family": "proportions",
+        "group": "trunk",
+        "factor": 1.2
+      },
+      {
+        "id": "gauge_05_source",
+        "family": "representation",
+        "kind": "gauge",
+        "degrees": 5,
+        "side": "source"
+      },
+      {
+        "id": "gauge_05_target",
+        "family": "representation",
+        "kind": "gauge",
+        "degrees": 5,
+        "side": "target"
+      },
+      {
+        "id": "gauge_05_both",
+        "family": "representation",
+        "kind": "gauge",
+        "degrees": 5,
+        "side": "both"
+      },
+      {
+        "id": "gauge_15_source",
+        "family": "representation",
+        "kind": "gauge",
+        "degrees": 15,
+        "side": "source"
+      },
+      {
+        "id": "gauge_15_target",
+        "family": "representation",
+        "kind": "gauge",
+        "degrees": 15,
+        "side": "target"
+      },
+      {
+        "id": "gauge_15_both",
+        "family": "representation",
+        "kind": "gauge",
+        "degrees": 15,
+        "side": "both"
+      },
+      {
+        "id": "gauge_30_source",
+        "family": "representation",
+        "kind": "gauge",
+        "degrees": 30,
+        "side": "source"
+      },
+      {
+        "id": "gauge_30_target",
+        "family": "representation",
+        "kind": "gauge",
+        "degrees": 30,
+        "side": "target"
+      },
+      {
+        "id": "gauge_30_both",
+        "family": "representation",
+        "kind": "gauge",
+        "degrees": 30,
+        "side": "both"
+      },
+      {
+        "id": "helper_root_source",
+        "family": "representation",
+        "kind": "root",
+        "side": "source"
+      },
+      {
+        "id": "helper_root_target",
+        "family": "representation",
+        "kind": "root",
+        "side": "target"
+      },
+      {
+        "id": "helper_root_both",
+        "family": "representation",
+        "kind": "root",
+        "side": "both"
+      },
+      {
+        "id": "helper_spine_source",
+        "family": "representation",
+        "kind": "spine",
+        "side": "source"
+      },
+      {
+        "id": "helper_spine_target",
+        "family": "representation",
+        "kind": "spine",
+        "side": "target"
+      },
+      {
+        "id": "helper_spine_both",
+        "family": "representation",
+        "kind": "spine",
+        "side": "both"
+      }
+    ],
+    "render_cases": [
+      "identity",
+      "legs_080",
+      "legs_120",
+      "trunk_080",
+      "trunk_120",
+      "gauge_05_target",
+      "gauge_15_target",
+      "gauge_15_both",
+      "helper_root_target",
+      "helper_root_both",
+      "helper_spine_target"
+    ],
+    "notes": [
+      "One known clip, one checkpoint, no inferential statistics or new-rig generalization claim",
+      "Source normalized once; no target renormalization after perturbations",
+      "Representation ground truth is original physical world motion on mapped original joints",
+      "Morphology reference copies original local rotations/root, is not a physical transfer GT",
+      "Helpers have prescribed identity transforms in reference; decoder receives no fixed-DOF mask",
+      "Contact labels heuristic from four named source paws, not annotated animal contacts"
+    ]
+  },
+  "source_audit": {
+    "parser": "bvhio",
+    "source": "/work/inputs/dog_run.bvh",
+    "total_frames": 155,
+    "start": 0,
+    "frames": 155,
+    "joint_count": 21,
+    "scale": 0.012531328590369062,
+    "raw_rest_extent_max": 79.79999828338623,
+    "normalized": true,
+    "fk_max_abs_error": 1.0064614892613122e-06,
+    "constant_translation_baked": [],
+    "root_offset_raw": [
+      -10.056300163269043,
+      7.733759880065918,
+      -472.54998779296875
+    ],
+    "root_translation_convention": "bvhio resolved channel components; root offset zero in Animation",
+    "axes": "unchanged; assumes Y-up",
+    "xz_centered": false,
+    "end_sites": "excluded",
+    "quaternion_order": "wxyz",
+    "normalization": "1/max(ptp(rest_named_joints, axis=0)); uniform XYZ",
+    "contacts": "Animation heuristic only; not animal contact ground truth"
+  },
+  "gauge_axes": [
+    [
+      0.4568246585232486,
+      -0.8214840437142648,
+      0.3412846279690561
+    ],
+    [
+      -0.31958360497701727,
+      -0.3046138870044586,
+      -0.8972606640625279
+    ],
+    [
+      0.9685326746740246,
+      -0.05451598089115009,
+      0.24284247140122703
+    ],
+    [
+      0.008978952666951596,
+      -0.992326167003081,
+      0.12332135536872035
+    ],
+    [
+      0.3172922933407912,
+      0.7569858757973621,
+      -0.5712249858241865
+    ],
+    [
+      -0.10335768914887798,
+      -0.9932334855077913,
+      0.05295688208201183
+    ],
+    [
+      0.4709510077484428,
+      0.7215071038790538,
+      -0.507575262747099
+    ],
+    [
+      0.27161113780039214,
+      -0.4071552058166137,
+      -0.8720390061225515
+    ],
+    [
+      0.05507204221079622,
+      0.5588897937270082,
+      -0.8274111847410056
+    ],
+    [
+      0.5594620724295124,
+      -0.7813507077825085,
+      0.27657415092638005
+    ],
+    [
+      -0.183471364767539,
+      -0.3568208896630841,
+      -0.9159787721396069
+    ],
+    [
+      0.5715570365191344,
+      0.4273697071752593,
+      -0.7004838951713296
+    ],
+    [
+      0.8310692814250976,
+      0.4576155095600379,
+      0.3160884288955845
+    ],
+    [
+      0.24296775548899707,
+      0.9690465995092086,
+      0.043764800608232755
+    ],
+    [
+      0.5147178850793458,
+      -0.8151350805999308,
+      0.26574480080481255
+    ],
+    [
+      0.19741129564418727,
+      0.8334840933287648,
+      -0.516074652080501
+    ],
+    [
+      -0.42149663902287,
+      0.05207164560497347,
+      0.9053337103059924
+    ],
+    [
+      0.11178334491692794,
+      0.004947786333906953,
+      -0.9937202841894579
+    ],
+    [
+      -0.16003359063018863,
+      0.9414021737592695,
+      0.2969026727925018
+    ],
+    [
+      -0.3037086768149814,
+      0.3667665493310298,
+      0.879342560052169
+    ],
+    [
+      0.28106621618825267,
+      0.14248169611567607,
+      -0.9490525530178076
+    ]
+  ],
+  "normalization_scale_for_all_metrics": 0.9999999999999999,
+  "checkpoint_step": 1500,
+  "no_training": true,
+  "physical_parity_tolerance": 2e-06,
+  "runner_sha256": "03c263c454ac339dee97c3f8d0e584b6ac574ab27dc20214c7bc1e703461d1b7",
+  "variants_sha256": "40fda62230e2b236dcea490292bb20a624b439c8bfb84c69391d8f2608aa22eb"
+}

@@ -1,0 +1,29 @@
+{
+  "source_label": "Dog run",
+  "target_label": "Known root helper CLAMPED",
+  "model_label": "POST-HOC oracle constraint / no retraining",
+  "note": "Known synthetic helper fixed to identity AFTER decoding; extra metadata, not automatic detection; no general-rig claim",
+  "intervention": "Only predicted root helper rotation replaced by identity; child rotations and root trajectory unchanged",
+  "helper_angle_degrees": {
+    "mean": 91.89239991871393,
+    "min": 85.27314117974225,
+    "max": 98.7169788682353
+  },
+  "before": {
+    "pose_percent_extent": 75.61902495228864,
+    "root_percent_extent": 4.976650857888306,
+    "world_percent_extent": 75.68719735734943
+  },
+  "after": {
+    "pose_percent_extent": 60.23162423314964,
+    "root_percent_extent": 4.976650018310689,
+    "world_percent_extent": 60.69373626953922
+  },
+  "after_vs_baseline": {
+    "pose_percent_extent": 60.80519855776947,
+    "root_percent_extent": 2.1303887690428813,
+    "world_percent_extent": 60.917562554885876
+  },
+  "export_max_abs": 8.501849748654422e-07,
+  "fps": 59.999880000240005
+}

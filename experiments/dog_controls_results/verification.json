@@ -1,0 +1,11 @@
+{
+  "cases": 24,
+  "main_bvh_exports_checked": 72,
+  "main_bvh_max_abs_error": 3.413068967894617e-06,
+  "posthoc_bvh_exports_checked": 1,
+  "representation_max_abs_parity": 4.6255012531304374e-07,
+  "mp4_files": 24,
+  "unit_tests_passed_on_thor": 9,
+  "source_support_samples": 0,
+  "note": "MP4 full decode performed by encode_videos.py on Thor; tests executed before packaging"
+}

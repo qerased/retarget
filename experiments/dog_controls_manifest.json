@@ -1,0 +1,196 @@
+{
+  "source_file": "dog_run.bvh",
+  "source_sha256": "b7f7c3016f7751772ff8506cd877a1d042beac7edf4fa70c92051a90a1413a62",
+  "checkpoint_sha256": "37771d95f30c951ee6f6375cba296687a2cf7defe8581b947baf50af072ec6b5",
+  "checkpoint_description": "animal_fit1500; same known dog run; no new training",
+  "seed": 20261208,
+  "legs_edges": [
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "RightArm",
+    "RightForeArm",
+    "RightHand",
+    "LeftLeg",
+    "LeftFoot",
+    "RightLeg",
+    "RightFoot"
+  ],
+  "trunk_edges": [
+    "Spine1"
+  ],
+  "cases": [
+    {
+      "id": "identity",
+      "family": "identity"
+    },
+    {
+      "id": "legs_080",
+      "family": "proportions",
+      "group": "legs",
+      "factor": 0.8
+    },
+    {
+      "id": "legs_090",
+      "family": "proportions",
+      "group": "legs",
+      "factor": 0.9
+    },
+    {
+      "id": "legs_110",
+      "family": "proportions",
+      "group": "legs",
+      "factor": 1.1
+    },
+    {
+      "id": "legs_120",
+      "family": "proportions",
+      "group": "legs",
+      "factor": 1.2
+    },
+    {
+      "id": "trunk_080",
+      "family": "proportions",
+      "group": "trunk",
+      "factor": 0.8
+    },
+    {
+      "id": "trunk_090",
+      "family": "proportions",
+      "group": "trunk",
+      "factor": 0.9
+    },
+    {
+      "id": "trunk_110",
+      "family": "proportions",
+      "group": "trunk",
+      "factor": 1.1
+    },
+    {
+      "id": "trunk_120",
+      "family": "proportions",
+      "group": "trunk",
+      "factor": 1.2
+    },
+    {
+      "id": "gauge_05_source",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 5,
+      "side": "source"
+    },
+    {
+      "id": "gauge_05_target",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 5,
+      "side": "target"
+    },
+    {
+      "id": "gauge_05_both",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 5,
+      "side": "both"
+    },
+    {
+      "id": "gauge_15_source",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 15,
+      "side": "source"
+    },
+    {
+      "id": "gauge_15_target",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 15,
+      "side": "target"
+    },
+    {
+      "id": "gauge_15_both",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 15,
+      "side": "both"
+    },
+    {
+      "id": "gauge_30_source",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 30,
+      "side": "source"
+    },
+    {
+      "id": "gauge_30_target",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 30,
+      "side": "target"
+    },
+    {
+      "id": "gauge_30_both",
+      "family": "representation",
+      "kind": "gauge",
+      "degrees": 30,
+      "side": "both"
+    },
+    {
+      "id": "helper_root_source",
+      "family": "representation",
+      "kind": "root",
+      "side": "source"
+    },
+    {
+      "id": "helper_root_target",
+      "family": "representation",
+      "kind": "root",
+      "side": "target"
+    },
+    {
+      "id": "helper_root_both",
+      "family": "representation",
+      "kind": "root",
+      "side": "both"
+    },
+    {
+      "id": "helper_spine_source",
+      "family": "representation",
+      "kind": "spine",
+      "side": "source"
+    },
+    {
+      "id": "helper_spine_target",
+      "family": "representation",
+      "kind": "spine",
+      "side": "target"
+    },
+    {
+      "id": "helper_spine_both",
+      "family": "representation",
+      "kind": "spine",
+      "side": "both"
+    }
+  ],
+  "render_cases": [
+    "identity",
+    "legs_080",
+    "legs_120",
+    "trunk_080",
+    "trunk_120",
+    "gauge_05_target",
+    "gauge_15_target",
+    "gauge_15_both",
+    "helper_root_target",
+    "helper_root_both",
+    "helper_spine_target"
+  ],
+  "notes": [
+    "One known clip, one checkpoint, no inferential statistics or new-rig generalization claim",
+    "Source normalized once; no target renormalization after perturbations",
+    "Representation ground truth is original physical world motion on mapped original joints",
+    "Morphology reference copies original local rotations/root, is not a physical transfer GT",
+    "Helpers have prescribed identity transforms in reference; decoder receives no fixed-DOF mask",
+    "Contact labels heuristic from four named source paws, not annotated animal contacts"
+  ]
+}
