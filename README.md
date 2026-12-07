@@ -1,5 +1,10 @@
 # Retargeting Motions to Diverse Skeletons via Learnable Flattening 🤸‍♂️
 
+> Research fork: inference, BVH preprocessing/export and training-geometry fixes.
+> See [the audit and reproducible tests](docs/debugging/README.md). Original
+> method attribution is retained; published quality is not yet reproduced.
+
+
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://example.com)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)

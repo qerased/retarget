@@ -1,0 +1,38 @@
+[
+  {
+    "clip": "dataset-1_bow_active_001.bvh",
+    "frames": 128,
+    "fork_preparation_vs_previous_adapter_excluding_last_max_abs": 0.0,
+    "network_fk_error_percent_height": 18.713860301416105,
+    "network_fk_vs_animation_max_abs": 1.9782663662759603e-07,
+    "export_independent_fk_max_abs": 2.0639432335989305e-06,
+    "source_root_min": [
+      -0.019437867647058824,
+      0.6533842229411765,
+      -0.17638644764705882
+    ],
+    "source_root_max": [
+      -0.0037691905882352938,
+      0.6684660911764705,
+      0.0027239058823529416
+    ]
+  },
+  {
+    "clip": "dataset-2_run_elderly_003.bvh",
+    "frames": 225,
+    "fork_preparation_vs_previous_adapter_excluding_last_max_abs": 0.0,
+    "network_fk_error_percent_height": 15.455081130960137,
+    "network_fk_vs_animation_max_abs": 1.706695944569958e-07,
+    "export_independent_fk_max_abs": 2.140764509328541e-06,
+    "source_root_min": [
+      -0.03980432352941176,
+      0.6031568611764707,
+      -3.629378991764706
+    ],
+    "source_root_max": [
+      0.016918051764705882,
+      0.6445913452941175,
+      3.3258982264705876
+    ]
+  }
+]

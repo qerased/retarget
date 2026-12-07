@@ -686,46 +686,17 @@ def quat_2_d6(qs):
 
 
 def rotmat_2_quat(ts):
-    d0, d1, d2 = ts[..., 0, 0], ts[..., 1, 1], ts[..., 2, 2]
+    """Convert rotation matrices to scalar-first quaternions.
 
-    q0 = (d0 + d1 + d2 + 1.0) / 4.0
-    q1 = (d0 - d1 - d2 + 1.0) / 4.0
-    q2 = (-d0 + d1 - d2 + 1.0) / 4.0
-    q3 = (-d0 - d1 + d2 + 1.0) / 4.0
+    Use a stable largest-component conversion: the old independent sign masks
+    overlapped at ties (e.g. exactly -90 degrees around Z) and reversed rotations.
+    This preserves the legacy 6D decoder's matrix convention and checkpoint ABI.
+    """
+    from scipy.spatial.transform import Rotation
 
-    q0 = np.sqrt(q0.clip(0, None))
-    q1 = np.sqrt(q1.clip(0, None))
-    q2 = np.sqrt(q2.clip(0, None))
-    q3 = np.sqrt(q3.clip(0, None))
-
-    c0 = (q0 >= q1) & (q0 >= q2) & (q0 >= q3)
-    c1 = (q1 >= q0) & (q1 >= q2) & (q1 >= q3)
-    c2 = (q2 >= q0) & (q2 >= q1) & (q2 >= q3)
-    c3 = (q3 >= q0) & (q3 >= q1) & (q3 >= q2)
-
-    q1[c0] *= np.sign(ts[c0, 2, 1] - ts[c0, 1, 2])
-    q2[c0] *= np.sign(ts[c0, 0, 2] - ts[c0, 2, 0])
-    q3[c0] *= np.sign(ts[c0, 1, 0] - ts[c0, 0, 1])
-
-    q0[c1] *= np.sign(ts[c1, 2, 1] - ts[c1, 1, 2])
-    q2[c1] *= np.sign(ts[c1, 1, 0] + ts[c1, 0, 1])
-    q3[c1] *= np.sign(ts[c1, 0, 2] + ts[c1, 2, 0])
-
-    q0[c2] *= np.sign(ts[c2, 0, 2] - ts[c2, 2, 0])
-    q1[c2] *= np.sign(ts[c2, 1, 0] + ts[c2, 0, 1])
-    q3[c2] *= np.sign(ts[c2, 2, 1] + ts[c2, 1, 2])
-
-    q0[c3] *= np.sign(ts[c3, 1, 0] - ts[c3, 0, 1])
-    q1[c3] *= np.sign(ts[c3, 2, 0] + ts[c3, 0, 2])
-    q2[c3] *= np.sign(ts[c3, 2, 1] + ts[c3, 1, 2])
-
-    qs = np.empty(ts.shape[:-2] + (4,))
-    qs[..., 0] = q0
-    qs[..., 1] = q1
-    qs[..., 2] = q2
-    qs[..., 3] = q3
-
-    return qs
+    matrices = np.asarray(ts)
+    quaternions = Rotation.from_matrix(matrices.reshape(-1, 3, 3)).as_quat()
+    return quaternions[:, [3, 0, 1, 2]].reshape(matrices.shape[:-2] + (4,))
 
 
 def d6_2_quat(d6):

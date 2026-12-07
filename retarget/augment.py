@@ -108,19 +108,23 @@ class RestPoseAugmentor(Augmentor):
         rotations_offset: torch.Tensor
             Offset rotation matrices
         rotations: torch.Tensor
-            Original rotation matrices in 6D representation
+            Row-encoded physical rotations [J,6] from Animation.as_graph.
         edges: List[int]
             Parent-child relationships in the skeleton
 
         Returns
         -------
         torch.Tensor
-            New rotations in 6D representation
+            Column-encoded decoder targets [J,6], not encoder input features.
+            Do not reapply this function to its own output. Frame changes must
+            be proper rotations; root is index 0 and edges contains parents.
+            FK assumes fixed offsets and an unchanged root trajectory.
         """
-        transform = torch.Tensor(d6_2_rotmat(rotations))
-        rotations_new = torch.zeros(transform.shape)
-    
-        rotations_new = torch.zeros(transform.shape)
+        # Graph input features store the first two ROWS, whereas the network's
+        # output/FK decoder uses COLUMNS. Recover the physical input rotation
+        # before changing local coordinate frames; encode targets as columns.
+        transform = d6_2_rotmat(rotations).transpose(-1, -2)
+        rotations_new = torch.zeros_like(transform)
         
         # Handle the root node (index 0)
         rotations_new[..., 0, :, :] = transform[..., 0, :, :] @ rotations_offset[0].T
@@ -136,7 +140,7 @@ class RestPoseAugmentor(Augmentor):
         )
 
         new_rotations = torch.Tensor(
-            rotmat_2_d6(rotations_new)
+            rotmat_2_d6(rotations_new.transpose(-1, -2))
         )
 
         return new_rotations

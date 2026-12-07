@@ -1,0 +1,14 @@
+{
+  "encoder": {
+    "d_model": 128,
+    "d_input": 18,
+    "nhead": 8,
+    "num_layers": 4
+  },
+  "decoder": {
+    "d_model": 128,
+    "d_input": 6,
+    "nhead": 8,
+    "num_layers": 4
+  }
+}

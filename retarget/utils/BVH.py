@@ -538,7 +538,7 @@ def save(
 
         f.write(
             "%sOFFSET %f %f %f\n"
-            % (t, anim.offsets[0, 0], anim.offsets[0, 1], anim.offsets[0, 2])
+            % (t, 0.0, 0.0, 0.0)
         )
         f.write(
             "%sCHANNELS 6 Xposition Yposition Zposition %s %s %s \n"
@@ -559,7 +559,7 @@ def save(
 
         f.write("MOTION\n")
         f.write("Frames: %i\n" % anim.shape[0])
-        f.write("Frame Time: %f\n" % frametime)
+        f.write("Frame Time: %.12f\n" % frametime)
 
         # if orients:
         #    rots = np.degrees((-anim.orients[np.newaxis] * anim.rotations).euler(order=order[::-1]))
@@ -567,7 +567,13 @@ def save(
         #    rots = np.degrees(anim.rotations.euler(order=order[::-1]))
         # rots = np.degrees(anim.rotations.euler(order=order[::-1]))
         # poss = anim.positions
-        rots = np.degrees(anim.rotations.euler(order="xyz"))
+        # BVH channels are intrinsic Euler rotations in the declared order.
+        # Reordering XYZ angles is not an Euler-order conversion.
+        from scipy.spatial.transform import Rotation
+        qs = anim.rotations.qs
+        rots = Rotation.from_quat(qs.reshape(-1, 4)[:, [1, 2, 3, 0]]).as_euler(
+            order.upper(), degrees=True
+        ).reshape(qs.shape[:-1] + (3,))
         poss = anim.positions
 
         for i in range(anim.shape[0]):
@@ -581,9 +587,9 @@ def save(
                             poss[i, j, 0],
                             poss[i, j, 1],
                             poss[i, j, 2],
-                            rots[i, j, ordermap[order[0]]],
-                            rots[i, j, ordermap[order[1]]],
-                            rots[i, j, ordermap[order[2]]],
+                            rots[i, j, 0],
+                            rots[i, j, 1],
+                            rots[i, j, 2],
                         )
                     )
 
@@ -592,9 +598,9 @@ def save(
                     f.write(
                         "%f %f %f "
                         % (
-                            rots[i, j, ordermap[order[0]]],
-                            rots[i, j, ordermap[order[1]]],
-                            rots[i, j, ordermap[order[2]]],
+                            rots[i, j, 0],
+                            rots[i, j, 1],
+                            rots[i, j, 2],
                         )
                     )
 

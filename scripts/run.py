@@ -29,7 +29,7 @@ def get_args() -> argparse.Namespace:
     parser.add_argument(
         "--model_name", "-m",
         type=str,
-        default="clear-monkey-418",
+        default="good-wave-692",
         help="Name of the model to load",
     )
     parser.add_argument(
@@ -125,7 +125,7 @@ if __name__ == "__main__":
 
     print(f"Using device: {device}")
 
-    src_animation, source_names, _ = load(str(args.src_path), ground_feet=False)
+    src_animation, source_names, source_metadata = load(str(args.src_path), ground_feet=False)
     print(f"Loaded source animation with {len(src_animation.rotations)} frames")
 
     if args.tgt_path:
@@ -156,8 +156,8 @@ if __name__ == "__main__":
 
     # Save reconstructed and ground truth animations
     output_base = os.path.join(args.output_dir, args.src_path.stem)
-    save(f"{output_base}_{args.model_name}.bvh", recon_anim, names=target_names)
-    save(f"{output_base}_gt.bvh", src_animation, names=source_names)
+    save(f"{output_base}_{args.model_name}.bvh", recon_anim, names=target_names, frametime=source_metadata[0])
+    save(f"{output_base}_gt.bvh", src_animation, names=source_names, frametime=source_metadata[0])
 
     print(f"Saved animations to {args.output_dir}")
     # report time taken on the device

@@ -85,6 +85,11 @@ class Tokenizer:
                 - fk_pose: Forward kinematics pose with root position subtracted
                 - edge_indexs: Edge indices for the pose graph
         """
+        # Animation and quaternion conversion are NumPy based. Do not mutate
+        # the caller's graph batch while crossing the inference/CPU boundary.
+        batch = batch.clone().cpu()
+        rotation_pred = rotation_pred.detach().cpu()
+        trajectory_pred = trajectory_pred.detach().cpu()
         fk_pose, edge_indexs = fk_for_batch(
             batch, rotation_pred, quater=False, device="cpu", rotations_fmt="d6"
         )

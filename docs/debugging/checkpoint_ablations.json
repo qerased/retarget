@@ -1,0 +1,74 @@
+[
+  {
+    "heads": 1,
+    "variant": "legacy",
+    "clip": "dataset-1_bow_active_001.bvh",
+    "error_percent_height": 15.835298127201265
+  },
+  {
+    "heads": 1,
+    "variant": "legacy",
+    "clip": "dataset-2_run_elderly_003.bvh",
+    "error_percent_height": 13.785563084902696
+  },
+  {
+    "heads": 2,
+    "variant": "legacy",
+    "clip": "dataset-1_bow_active_001.bvh",
+    "error_percent_height": 13.000039769368652
+  },
+  {
+    "heads": 2,
+    "variant": "legacy",
+    "clip": "dataset-2_run_elderly_003.bvh",
+    "error_percent_height": 11.456441391271063
+  },
+  {
+    "heads": 4,
+    "variant": "legacy",
+    "clip": "dataset-1_bow_active_001.bvh",
+    "error_percent_height": 15.570064040494318
+  },
+  {
+    "heads": 4,
+    "variant": "legacy",
+    "clip": "dataset-2_run_elderly_003.bvh",
+    "error_percent_height": 15.483748576551625
+  },
+  {
+    "heads": 8,
+    "variant": "legacy",
+    "clip": "dataset-1_bow_active_001.bvh",
+    "error_percent_height": 18.716519051727147
+  },
+  {
+    "heads": 8,
+    "variant": "column_input",
+    "clip": "dataset-1_bow_active_001.bvh",
+    "error_percent_height": 12.11864121485729
+  },
+  {
+    "heads": 8,
+    "variant": "legacy",
+    "clip": "dataset-2_run_elderly_003.bvh",
+    "error_percent_height": 15.450821296454539
+  },
+  {
+    "heads": 8,
+    "variant": "column_input",
+    "clip": "dataset-2_run_elderly_003.bvh",
+    "error_percent_height": 9.826162815169667
+  },
+  {
+    "heads": 16,
+    "variant": "legacy",
+    "clip": "dataset-1_bow_active_001.bvh",
+    "error_percent_height": 18.796539158411758
+  },
+  {
+    "heads": 16,
+    "variant": "legacy",
+    "clip": "dataset-2_run_elderly_003.bvh",
+    "error_percent_height": 14.971717034536788
+  }
+]

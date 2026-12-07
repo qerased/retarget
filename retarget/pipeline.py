@@ -50,7 +50,7 @@ def load_pretrained_model(
         with open(model_config_path, "r") as f:
             model_config = json.load(f)
 
-    checkpoint = torch.load(checkpoint_path, map_location=device)
+    checkpoint = torch.load(checkpoint_path, map_location=device, weights_only=True)
     model = TransformerAutoEncoder.from_pretrained(
         checkpoint["epoch"], checkpoint=checkpoint, model_config=model_config
     )
@@ -72,7 +72,17 @@ def _retarget_animation_with_model(
     if target_animation is None:
         target_animation = source_animation
 
-     # Prepare source and target animations
+    # The target supplies a skeleton, not a second time series. Give it one
+    # graph per source frame, regardless of the target BVH's clip length.
+    if len(target_animation) != len(source_animation):
+        target_animation = Animation(
+            Quaternions.id((len(source_animation), len(target_animation.parents))),
+            np.zeros((len(source_animation), len(target_animation.parents), 3)),
+            target_animation.orients.copy(), target_animation.offsets.copy(),
+            target_animation.parents.copy(),
+        )
+
+    # Prepare source and target animations
     src = tokenizer.encode(source_animation)
     tgt = tokenizer.encode(target_animation)
 

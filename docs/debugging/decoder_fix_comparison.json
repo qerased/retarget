@@ -1,0 +1,75 @@
+{
+  "checkpoint": "models/local/good-wave-692_best_model.pt",
+  "checkpoint_sha256": "e9dd89a7a896104e6d1dd0b157576b934149ae2c157ca9c66f0f2375a7d24433",
+  "input_directory": "processed_preserved",
+  "strict_state_dict": true,
+  "config": {
+    "encoder": {
+      "d_model": 128,
+      "d_input": 18,
+      "nhead": 8,
+      "num_layers": 4
+    },
+    "decoder": {
+      "d_model": 128,
+      "d_input": 6,
+      "nhead": 8,
+      "num_layers": 4
+    }
+  },
+  "cases": [
+    {
+      "name": "dataset-1_bow_active_001",
+      "frames": 128,
+      "fps": 30.0,
+      "source_joints": 21,
+      "target_joints": 20,
+      "reconstruction_root_relative_mean_position_error_model_units": 0.18704498670913824,
+      "source_rest_height_model_units": 0.9993577647058822,
+      "error_percent_rest_height": 18.716519080050062,
+      "root_trajectory_mean_error_model_units": 0.48063557371289006,
+      "cpu_gpu_max_position_difference": 4.6961161917491445e-07,
+      "cpu_gpu_position_tolerance": 0.0009993577647058821,
+      "gpu_network_seconds_reconstruction": 0.2632334269583225,
+      "gpu_network_seconds_retarget": 0.030211843084543943,
+      "export_roundtrip_max_abs_error": {
+        "source": 3.237995647234482e-07,
+        "reconstruction": 3.027731735882888e-07,
+        "target_rest": 5.7172232170721315e-08,
+        "retargeted": 4.1082357571387007e-07
+      }
+    },
+    {
+      "name": "dataset-2_run_elderly_003",
+      "frames": 225,
+      "fps": 30.0,
+      "source_joints": 21,
+      "target_joints": 20,
+      "reconstruction_root_relative_mean_position_error_model_units": 0.154408982622392,
+      "source_rest_height_model_units": 0.9993577647058822,
+      "error_percent_rest_height": 15.450821325017234,
+      "root_trajectory_mean_error_model_units": 1.5607071780470663,
+      "cpu_gpu_max_position_difference": 7.878745126865816e-07,
+      "cpu_gpu_position_tolerance": 0.0009993577647058821,
+      "gpu_network_seconds_reconstruction": 0.04020764632150531,
+      "gpu_network_seconds_retarget": 0.013224681839346886,
+      "export_roundtrip_max_abs_error": {
+        "source": 6.173437094858514e-07,
+        "reconstruction": 3.7376508477127146e-07,
+        "target_rest": 1.5072001424698556e-07,
+        "retargeted": 2.60072963775837e-07
+      }
+    }
+  ],
+  "limitations": [
+    "author processed split unavailable",
+    "synthetic humanoid target, not quadruped",
+    "no ground-truth cross-topology motion",
+    "no training or postprocessing"
+  ],
+  "adapters": [
+    "fork corrected quaternion conversion and CPU transfer",
+    "explicit BVH exporter: zero root offset and original frame time",
+    "per-frame world pose preservation when removing dummy root in preprocessing"
+  ]
+}

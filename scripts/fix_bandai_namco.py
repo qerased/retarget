@@ -400,6 +400,24 @@ def writeMotion(
         writeMotion(file, child, frame, percision)
 
 
+def detach_preserving_world_frames(old_root):
+    """Remove a single dummy root without reinterpreting child-local keyframes."""
+    if len(old_root.Children) != 1:
+        raise ValueError("Dummy root must have exactly one child")
+    child = old_root.Children[0]
+    start, end = old_root.getKeyframeRange()
+    snapshots = []
+    for frame in range(start, end + 1):
+        old_root.loadPose(frame, recursive=True)
+        snapshots.append((frame, glm.vec3(child.PositionWorld), glm.quat(child.RotationWorld)))
+    root = child.clearParent()
+    for frame, position, rotation in snapshots:
+        root.PositionWorld = position
+        root.RotationWorld = rotation
+        root.writePose(frame, recursive=False)
+    return root
+
+
 def modifyFile(source: str, destination: str):
     print(f"Fixing {source} to {destination}")
     root = readAsHierarchy(source)
@@ -438,7 +456,8 @@ def modifyFile(source: str, destination: str):
 
     # key frame corrections, turns joints so than Z- axis always points forward
     # DELETE THIS LOOP IF THE BONE ROLL DOES NOT MATTER TO YOU.
-    for frame in range(*root.getKeyframeRange()):
+    start, end = root.getKeyframeRange()
+    for frame in range(start, end + 1):
         root.loadPose(frame, recursive=True)
         layout[2][0].roll(-90)  # Spine
         layout[3][0].roll(-90)  # Chest
@@ -459,7 +478,7 @@ def modifyFile(source: str, destination: str):
     root.applyRestposeScale(recursive=True, bake=False, bakeKeyframes=True)
 
     # remove the root joint
-    root = root.Children[0].clearParent()
+    root = detach_preserving_world_frames(root)
 
     writeHierarchy(path=destination, root=root, frameTime=1 / 30)
 
