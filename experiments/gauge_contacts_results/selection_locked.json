@@ -1,0 +1,23 @@
+{
+  "step": 4000,
+  "validation": {
+    "step": 4000,
+    "validation_score": 7.895164438617492,
+    "clips": [
+      {
+        "file": "dataset-1_walk_happy_001.bvh",
+        "frames": 213,
+        "pose_percent": 3.278750749102148,
+        "root_percent": 5.724626475199707
+      },
+      {
+        "file": "dataset-1_run_happy_001.bvh",
+        "frames": 140,
+        "pose_percent": 2.6078969169441537,
+        "root_percent": 4.179054735988975
+      }
+    ],
+    "seconds": 488.64280308410525
+  },
+  "training_seconds": 488.6786680058576
+}

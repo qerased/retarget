@@ -3,8 +3,8 @@ import argparse,hashlib,json,shutil,urllib.request
 from pathlib import Path
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('workspace');args=p.parse_args();out=Path(args.workspace);out.mkdir(parents=True,exist_ok=True)
-    manifest_path=Path(__file__).with_name('generalization_manifest.json');manifest=json.loads(manifest_path.read_text())
+    p=argparse.ArgumentParser();p.add_argument('workspace');p.add_argument('--manifest',type=Path,default=Path(__file__).with_name('generalization_manifest.json'));args=p.parse_args();out=Path(args.workspace);out.mkdir(parents=True,exist_ok=True)
+    manifest_path=args.manifest;manifest=json.loads(manifest_path.read_text())
     inputs=out/'inputs';inputs.mkdir(exist_ok=True)
     for entry in manifest['entries']:
         path=inputs/entry['file']

@@ -64,3 +64,50 @@ This confirms learning on one known clip. It does not establish generalization,
 retargeting quality, or that the rest-pose augmentation fix caused improvement:
 this diagnostic used no augmentation. Next use a fixed multi-clip split and
 separately evaluate reconstruction and retargeting on unseen motion/skeletons.
+
+## Controlled gauge/contact pilot
+
+```sh
+python experiments/prepare_generalization.py /path/to/gauge_workspace \
+  --manifest experiments/gauge_contacts_manifest.json
+PYTHONPATH=. python experiments/generalize_clips.py /path/to/gauge_workspace
+PYTHONPATH=. python experiments/evaluate_gauge_contacts.py \
+  /path/to/gauge_workspace /path/to/no_augmentation_workspace/results
+python experiments/render_gauge_contacts.py /path/to/gauge_workspace/comparison/CLIP
+python -m unittest discover -s tests -p test_gauge_view.py
+python -m unittest discover -s tests -p test_grounding.py
+```
+
+Run training/evaluation from the repository root with the published weights,
+CUDA dependencies and checkpoint config available. The baseline uses the
+original generalization manifest and same 4000-step budget. Do not initialize
+this run from the previously fine-tuned baseline. The new manifest fixes eight
+train, two validation, three previously inspected regression and two fresh
+probe clips. Author-pretraining overlap is unknown. All clips share a human rig.
+
+Gauge augmentation changes joint coordinate frames consistently with FK and
+the checkpoint's row-input/column-output rotation representation. It preserves
+world motion, lengths and topology; it does not simulate another species.
+Evaluation tests original/source-only/target-only/both-frame changes and saves
+both models' predictions. Only validation selects checkpoints.
+
+The altered-proportion 20-joint target is a separate stress test without paired
+GT. `grounding.py` applies one constant Y translation based on heuristic source
+contacts, using exact Foot/Toes names. This is offline height alignment, not IK,
+footlocking, a quadruped contact detector or a learned improvement. It leaves
+velocity unchanged and can worsen penetration. Both raw and aligned outputs
+are independently checked with bvhio. The renderer uses the evaluation floor
+and a shared source-following camera, never separate prediction alignment.
+
+A leaf-only target frame rotation can leave every decoder input unchanged while
+changing the local rotation target. `test_leaf_rotation_target_is_not_observable_from_rest_positions`
+records this counterexample: exact local rotation supervision is not identifiable
+from these inputs in general. It does not prevent exact world-position FK and
+has not been shown to explain the measured errors.
+
+Observed 2026-12-07: selected augmented step4000, 488.7s. Fresh walk/run probes:
+both-gauge pose errors6.28→4.41% and5.89→3.84% relative to the no-augmentation
+baseline. Original-rig pose errors2.09→2.46% and2.21→2.22%; there is a tradeoff,
+not universal improvement. Constant height alignment reduces walking hover but
+augmented dance minimum foot height worsens from−7.09 to−16.04% of source height.
+One seed, two fresh probes, no significance estimate or quadruped validation.

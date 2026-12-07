@@ -1,0 +1,703 @@
+{
+  "protocol": {
+    "steps": 4000,
+    "lr": 0.0001,
+    "seed": 42,
+    "batch_size": 32,
+    "initialization": "published best model, not single-clip-finetuned",
+    "augmentation": true,
+    "selection": "minimum validation clip-macro mean of pose_percent_height + root_percent_height; evaluate each250steps; test only after selection",
+    "limits": "clip-level split; common source rig; unknown author pretraining overlap; synthetic target only",
+    "objective": "same reduced single-clip diagnostic: position100, root_children100, geodesic5, root10, velocity1",
+    "target": "arms1.4 legs0.8 torso1.2 Chest removed (21 to20); no paired ground truth",
+    "gauge_degrees": 20,
+    "identity_probability": 0.5,
+    "gauge_rng_seed": 1042,
+    "comparison": "same 8train2val, init/clip sampling/losses/budget as preceding baseline; gauge RNG independent",
+    "gauge_test": "seed20261207 uniform XYZ +-15degrees perjoint, same topology/length; physical world positions exact reference",
+    "grounding": "independent constant Y translation inferred from source foot contacts: height<=0.03H speed<=0.2H/s; no IK"
+  },
+  "results": [
+    {
+      "file": "dataset-1_walk_normal_001.bvh",
+      "evaluation_role": "previously_inspected_regression",
+      "frames": 195,
+      "height": 0.9993577647058822,
+      "models": {
+        "baseline": {
+          "checkpoint_step": 3250,
+          "metrics": {
+            "original": {
+              "pose_percent": 1.6122331728855284,
+              "root_percent": 2.427276072270207
+            },
+            "source_gauge": {
+              "pose_percent": 4.890288708856604,
+              "root_percent": 3.1930602323630035
+            },
+            "target_gauge": {
+              "pose_percent": 4.800703134741276,
+              "root_percent": 3.345973199271457
+            },
+            "both_gauge": {
+              "pose_percent": 6.075844421333365,
+              "root_percent": 3.7500150420083003
+            }
+          },
+          "grounding": {
+            "status": "aligned",
+            "delta_y": -0.09534679282797132,
+            "ground_y": 0.029988628011923934,
+            "contact_count": 180,
+            "matched_foot_names": [
+              "Foot_L",
+              "Toes_L",
+              "Foot_R",
+              "Toes_R"
+            ],
+            "raw_ground_clearance": {
+              "mean": 0.09916334875807928,
+              "median": 0.09534679282797132,
+              "min": 0.0716379151901977,
+              "max": 0.1334982812381283,
+              "mean_abs": 0.09916334875807928
+            },
+            "corrected_ground_clearance": {
+              "mean": 0.003816555930107969,
+              "median": 3.469446951953614e-18,
+              "min": -0.02370887763777361,
+              "max": 0.03815148841015696,
+              "mean_abs": 0.013287742382035969
+            },
+            "foot_speed_max_change": 0.0,
+            "contact_height_threshold": 0.029980732941176466,
+            "contact_speed_threshold": 0.19987155294117645,
+            "assumptions": [
+              "Human Foot/Toes names, exact cross-skeleton matches",
+              "Shared units and Y-up world frame; synchronized frames",
+              "Flat stationary ground estimated from all source foot heights",
+              "Heuristic source contacts; constant height alignment only, not IK or foot locking"
+            ],
+            "ground_reduction": "linear percentile 5 over flattened time x all source Foot/Toes joints",
+            "target_speed_on_source_contacts_percent_height_per_second": 33.52696745880781,
+            "export_raw_max_abs": 1.4423723619927387e-06,
+            "export_grounded_max_abs": 1.2775123491570728e-06,
+            "raw_all_frames_lowest_foot_median_percent": 9.485564064525486,
+            "raw_all_frames_min_foot_height_percent": 7.1683953154935685,
+            "grounded_all_frames_lowest_foot_median_percent": -0.055242661085189625,
+            "grounded_all_frames_min_foot_height_percent": -2.372411410117106
+          }
+        },
+        "augmented": {
+          "checkpoint_step": 4000,
+          "metrics": {
+            "original": {
+              "pose_percent": 1.9371892100126373,
+              "root_percent": 1.8518597195026858
+            },
+            "source_gauge": {
+              "pose_percent": 2.989297736866768,
+              "root_percent": 2.4833525598520394
+            },
+            "target_gauge": {
+              "pose_percent": 3.613468846002198,
+              "root_percent": 1.9594703249029788
+            },
+            "both_gauge": {
+              "pose_percent": 3.808159462482694,
+              "root_percent": 2.655674647244212
+            }
+          },
+          "grounding": {
+            "status": "aligned",
+            "delta_y": -0.09719002243694695,
+            "ground_y": 0.029988628011923934,
+            "contact_count": 180,
+            "matched_foot_names": [
+              "Foot_L",
+              "Toes_L",
+              "Foot_R",
+              "Toes_R"
+            ],
+            "raw_ground_clearance": {
+              "mean": 0.09834998318290021,
+              "median": 0.09719002243694695,
+              "min": 0.06839926000891679,
+              "max": 0.14230377231962346,
+              "mean_abs": 0.09834998318290021
+            },
+            "corrected_ground_clearance": {
+              "mean": 0.0011599607459532523,
+              "median": 3.469446951953614e-18,
+              "min": -0.02879076242803016,
+              "max": 0.045113749882676496,
+              "mean_abs": 0.013430639049324445
+            },
+            "foot_speed_max_change": 2.220446049250313e-16,
+            "contact_height_threshold": 0.029980732941176466,
+            "contact_speed_threshold": 0.19987155294117645,
+            "assumptions": [
+              "Human Foot/Toes names, exact cross-skeleton matches",
+              "Shared units and Y-up world frame; synchronized frames",
+              "Flat stationary ground estimated from all source foot heights",
+              "Heuristic source contacts; constant height alignment only, not IK or foot locking"
+            ],
+            "ground_reduction": "linear percentile 5 over flattened time x all source Foot/Toes joints",
+            "target_speed_on_source_contacts_percent_height_per_second": 33.08476732231274,
+            "export_raw_max_abs": 1.2523858123336673e-06,
+            "export_grounded_max_abs": 1.2970576760001906e-06,
+            "raw_all_frames_lowest_foot_median_percent": 9.53672507726875,
+            "raw_all_frames_min_foot_height_percent": 6.84432166582977,
+            "grounded_all_frames_lowest_foot_median_percent": -0.18852306402633848,
+            "grounded_all_frames_min_foot_height_percent": -2.8809264754653197
+          }
+        }
+      }
+    },
+    {
+      "file": "dataset-1_run_normal_001.bvh",
+      "evaluation_role": "previously_inspected_regression",
+      "frames": 24,
+      "height": 0.999357694117647,
+      "models": {
+        "baseline": {
+          "checkpoint_step": 3250,
+          "metrics": {
+            "original": {
+              "pose_percent": 3.2169277041669893,
+              "root_percent": 4.559046999633813
+            },
+            "source_gauge": {
+              "pose_percent": 6.465216418976551,
+              "root_percent": 6.321706525701618
+            },
+            "target_gauge": {
+              "pose_percent": 4.593572441743696,
+              "root_percent": 4.772834558134391
+            },
+            "both_gauge": {
+              "pose_percent": 6.745305694295384,
+              "root_percent": 5.819397296520914
+            }
+          },
+          "grounding": {
+            "status": "aligned",
+            "delta_y": -0.1447718239556321,
+            "ground_y": 0.02867912908552929,
+            "contact_count": 7,
+            "matched_foot_names": [
+              "Foot_L",
+              "Toes_L",
+              "Foot_R",
+              "Toes_R"
+            ],
+            "raw_ground_clearance": {
+              "mean": 0.14166170019033095,
+              "median": 0.1447718239556321,
+              "min": 0.0820043288331596,
+              "max": 0.1897396797932166,
+              "mean_abs": 0.14166170019033095
+            },
+            "corrected_ground_clearance": {
+              "mean": -0.0031101237653011543,
+              "median": -1.3877787807814457e-17,
+              "min": -0.0627674951224725,
+              "max": 0.04496785583758452,
+              "mean_abs": 0.03874642679838728
+            },
+            "foot_speed_max_change": 0.0,
+            "contact_height_threshold": 0.02998073082352941,
+            "contact_speed_threshold": 0.1998715388235294,
+            "assumptions": [
+              "Human Foot/Toes names, exact cross-skeleton matches",
+              "Shared units and Y-up world frame; synchronized frames",
+              "Flat stationary ground estimated from all source foot heights",
+              "Heuristic source contacts; constant height alignment only, not IK or foot locking"
+            ],
+            "ground_reduction": "linear percentile 5 over flattened time x all source Foot/Toes joints",
+            "target_speed_on_source_contacts_percent_height_per_second": 125.94670593651371,
+            "export_raw_max_abs": 1.3048671320126104e-06,
+            "export_grounded_max_abs": 1.2931224897400062e-06,
+            "raw_all_frames_lowest_foot_median_percent": 9.38257230169114,
+            "raw_all_frames_min_foot_height_percent": 6.545568745576668,
+            "grounded_all_frames_lowest_foot_median_percent": -5.103914849784089,
+            "grounded_all_frames_min_foot_height_percent": -7.940918405898563
+          }
+        },
+        "augmented": {
+          "checkpoint_step": 4000,
+          "metrics": {
+            "original": {
+              "pose_percent": 2.7778474613786908,
+              "root_percent": 2.1189292551957273
+            },
+            "source_gauge": {
+              "pose_percent": 4.1826451642206965,
+              "root_percent": 2.08399637715773
+            },
+            "target_gauge": {
+              "pose_percent": 4.226990445904539,
+              "root_percent": 2.041528171060368
+            },
+            "both_gauge": {
+              "pose_percent": 5.31993527284702,
+              "root_percent": 1.868418784506366
+            }
+          },
+          "grounding": {
+            "status": "aligned",
+            "delta_y": -0.07544388553801369,
+            "ground_y": 0.02867912908552929,
+            "contact_count": 7,
+            "matched_foot_names": [
+              "Foot_L",
+              "Toes_L",
+              "Foot_R",
+              "Toes_R"
+            ],
+            "raw_ground_clearance": {
+              "mean": 0.07671784161282949,
+              "median": 0.07544388553801369,
+              "min": 0.06656010525170751,
+              "max": 0.09408444099306199,
+              "mean_abs": 0.07671784161282949
+            },
+            "corrected_ground_clearance": {
+              "mean": 0.001273956074815813,
+              "median": 0.0,
+              "min": -0.008883780286306181,
+              "max": 0.018640555455048294,
+              "mean_abs": 0.006586094504044856
+            },
+            "foot_speed_max_change": 2.220446049250313e-16,
+            "contact_height_threshold": 0.02998073082352941,
+            "contact_speed_threshold": 0.1998715388235294,
+            "assumptions": [
+              "Human Foot/Toes names, exact cross-skeleton matches",
+              "Shared units and Y-up world frame; synchronized frames",
+              "Flat stationary ground estimated from all source foot heights",
+              "Heuristic source contacts; constant height alignment only, not IK or foot locking"
+            ],
+            "ground_reduction": "linear percentile 5 over flattened time x all source Foot/Toes joints",
+            "target_speed_on_source_contacts_percent_height_per_second": 55.811358324405596,
+            "export_raw_max_abs": 1.1671736530050048e-06,
+            "export_grounded_max_abs": 1.1225307867956946e-06,
+            "raw_all_frames_lowest_foot_median_percent": 8.991577532404612,
+            "raw_all_frames_min_foot_height_percent": 6.660288467631679,
+            "grounded_all_frames_lowest_foot_median_percent": 1.4423400589667703,
+            "grounded_all_frames_min_foot_height_percent": -0.8889490058061628
+          }
+        }
+      }
+    },
+    {
+      "file": "dataset-1_dance-short_normal_001.bvh",
+      "evaluation_role": "previously_inspected_regression",
+      "frames": 1901,
+      "height": 0.9993577647058822,
+      "models": {
+        "baseline": {
+          "checkpoint_step": 3250,
+          "metrics": {
+            "original": {
+              "pose_percent": 9.029280530074038,
+              "root_percent": 6.993499660559093
+            },
+            "source_gauge": {
+              "pose_percent": 10.618534020022238,
+              "root_percent": 6.946071587050963
+            },
+            "target_gauge": {
+              "pose_percent": 10.495511490065569,
+              "root_percent": 6.1144837334520545
+            },
+            "both_gauge": {
+              "pose_percent": 11.235256283907447,
+              "root_percent": 6.406826260210496
+            }
+          },
+          "grounding": {
+            "status": "aligned",
+            "delta_y": -0.10572166945133527,
+            "ground_y": 0.03372638473231703,
+            "contact_count": 2219,
+            "matched_foot_names": [
+              "Foot_L",
+              "Toes_L",
+              "Foot_R",
+              "Toes_R"
+            ],
+            "raw_ground_clearance": {
+              "mean": 0.10448880521264887,
+              "median": 0.10572166945133527,
+              "min": -0.02546185647945854,
+              "max": 0.23261308777226264,
+              "mean_abs": 0.10461627280819583
+            },
+            "corrected_ground_clearance": {
+              "mean": -0.0012328642386863775,
+              "median": 6.938893903907228e-18,
+              "min": -0.1311835259307938,
+              "max": 0.12689141832092737,
+              "mean_abs": 0.02361317062287356
+            },
+            "foot_speed_max_change": 4.440892098500626e-16,
+            "contact_height_threshold": 0.029980732941176466,
+            "contact_speed_threshold": 0.19987155294117645,
+            "assumptions": [
+              "Human Foot/Toes names, exact cross-skeleton matches",
+              "Shared units and Y-up world frame; synchronized frames",
+              "Flat stationary ground estimated from all source foot heights",
+              "Heuristic source contacts; constant height alignment only, not IK or foot locking"
+            ],
+            "ground_reduction": "linear percentile 5 over flattened time x all source Foot/Toes joints",
+            "target_speed_on_source_contacts_percent_height_per_second": 36.46000018808147,
+            "export_raw_max_abs": 1.3783744832046585e-06,
+            "export_grounded_max_abs": 1.4135022218392246e-06,
+            "raw_all_frames_lowest_foot_median_percent": 9.950663642768324,
+            "raw_all_frames_min_foot_height_percent": -15.817744427182797,
+            "grounded_all_frames_lowest_foot_median_percent": -0.6282974845762749,
+            "grounded_all_frames_min_foot_height_percent": -26.396705554527404
+          }
+        },
+        "augmented": {
+          "checkpoint_step": 4000,
+          "metrics": {
+            "original": {
+              "pose_percent": 8.639284229195475,
+              "root_percent": 5.40647047986189
+            },
+            "source_gauge": {
+              "pose_percent": 8.921431912028066,
+              "root_percent": 5.2615552597240365
+            },
+            "target_gauge": {
+              "pose_percent": 9.202073610383696,
+              "root_percent": 5.150900068131767
+            },
+            "both_gauge": {
+              "pose_percent": 9.17908423546706,
+              "root_percent": 5.103145076706237
+            }
+          },
+          "grounding": {
+            "status": "aligned",
+            "delta_y": -0.08945282307462826,
+            "ground_y": 0.03372638473231703,
+            "contact_count": 2219,
+            "matched_foot_names": [
+              "Foot_L",
+              "Toes_L",
+              "Foot_R",
+              "Toes_R"
+            ],
+            "raw_ground_clearance": {
+              "mean": 0.09129610472748476,
+              "median": 0.08945282307462826,
+              "min": -0.026571433455720987,
+              "max": 0.23914134957109873,
+              "mean_abs": 0.09134840190146282
+            },
+            "corrected_ground_clearance": {
+              "mean": 0.0018432816528564811,
+              "median": -6.938893903907228e-18,
+              "min": -0.11602425653034926,
+              "max": 0.14968852649647046,
+              "mean_abs": 0.02027603792622475
+            },
+            "foot_speed_max_change": 2.220446049250313e-16,
+            "contact_height_threshold": 0.029980732941176466,
+            "contact_speed_threshold": 0.19987155294117645,
+            "assumptions": [
+              "Human Foot/Toes names, exact cross-skeleton matches",
+              "Shared units and Y-up world frame; synchronized frames",
+              "Flat stationary ground estimated from all source foot heights",
+              "Heuristic source contacts; constant height alignment only, not IK or foot locking"
+            ],
+            "ground_reduction": "linear percentile 5 over flattened time x all source Foot/Toes joints",
+            "target_speed_on_source_contacts_percent_height_per_second": 25.200580296318524,
+            "export_raw_max_abs": 1.4392947474684004e-06,
+            "export_grounded_max_abs": 1.3435928113356144e-06,
+            "raw_all_frames_lowest_foot_median_percent": 8.604745139974849,
+            "raw_all_frames_min_foot_height_percent": -7.087252249245853,
+            "grounded_all_frames_lowest_foot_median_percent": -0.3462858354991727,
+            "grounded_all_frames_min_foot_height_percent": -16.038283224719873
+          }
+        }
+      }
+    },
+    {
+      "file": "dataset-1_walk_proud_001.bvh",
+      "evaluation_role": "new_probe_locked_before_this_training",
+      "frames": 331,
+      "height": 0.9993577647058822,
+      "models": {
+        "baseline": {
+          "checkpoint_step": 3250,
+          "metrics": {
+            "original": {
+              "pose_percent": 2.0908598287650078,
+              "root_percent": 2.9684506621454547
+            },
+            "source_gauge": {
+              "pose_percent": 4.339255325799559,
+              "root_percent": 4.855841177788269
+            },
+            "target_gauge": {
+              "pose_percent": 5.7189104440190786,
+              "root_percent": 3.750036662577524
+            },
+            "both_gauge": {
+              "pose_percent": 6.281333766604235,
+              "root_percent": 5.452077952334009
+            }
+          },
+          "grounding": {
+            "status": "aligned",
+            "delta_y": -0.0909372826321428,
+            "ground_y": 0.029988651999275598,
+            "contact_count": 353,
+            "matched_foot_names": [
+              "Foot_L",
+              "Toes_L",
+              "Foot_R",
+              "Toes_R"
+            ],
+            "raw_ground_clearance": {
+              "mean": 0.09440296238577979,
+              "median": 0.0909372826321428,
+              "min": 0.058565518147220205,
+              "max": 0.13055348158129848,
+              "mean_abs": 0.09440296238577979
+            },
+            "corrected_ground_clearance": {
+              "mean": 0.0034656797536369867,
+              "median": 0.0,
+              "min": -0.0323717644849226,
+              "max": 0.03961619894915569,
+              "mean_abs": 0.012937082472211944
+            },
+            "foot_speed_max_change": 2.220446049250313e-16,
+            "contact_height_threshold": 0.029980732941176466,
+            "contact_speed_threshold": 0.19987155294117645,
+            "assumptions": [
+              "Human Foot/Toes names, exact cross-skeleton matches",
+              "Shared units and Y-up world frame; synchronized frames",
+              "Flat stationary ground estimated from all source foot heights",
+              "Heuristic source contacts; constant height alignment only, not IK or foot locking"
+            ],
+            "ground_reduction": "linear percentile 5 over flattened time x all source Foot/Toes joints",
+            "target_speed_on_source_contacts_percent_height_per_second": 24.812789464222515,
+            "export_raw_max_abs": 1.2909365108004778e-06,
+            "export_grounded_max_abs": 1.2835343700529078e-06,
+            "raw_all_frames_lowest_foot_median_percent": 8.914470706501952,
+            "raw_all_frames_min_foot_height_percent": 5.860315516181178,
+            "grounded_all_frames_lowest_foot_median_percent": -0.18510162322386098,
+            "grounded_all_frames_min_foot_height_percent": -3.239256813544645
+          }
+        },
+        "augmented": {
+          "checkpoint_step": 4000,
+          "metrics": {
+            "original": {
+              "pose_percent": 2.456781066660313,
+              "root_percent": 2.3349741345698254
+            },
+            "source_gauge": {
+              "pose_percent": 3.331992146352412,
+              "root_percent": 3.0931088999944287
+            },
+            "target_gauge": {
+              "pose_percent": 4.166997540962407,
+              "root_percent": 2.7408977123660017
+            },
+            "both_gauge": {
+              "pose_percent": 4.4123406779128445,
+              "root_percent": 3.541036956955279
+            }
+          },
+          "grounding": {
+            "status": "aligned",
+            "delta_y": -0.09692454360618087,
+            "ground_y": 0.029988651999275598,
+            "contact_count": 353,
+            "matched_foot_names": [
+              "Foot_L",
+              "Toes_L",
+              "Foot_R",
+              "Toes_R"
+            ],
+            "raw_ground_clearance": {
+              "mean": 0.09669947159333293,
+              "median": 0.09692454360618087,
+              "min": 0.06722541937802541,
+              "max": 0.1338967739498096,
+              "mean_abs": 0.09669947159333293
+            },
+            "corrected_ground_clearance": {
+              "mean": -0.0002250720128479343,
+              "median": 0.0,
+              "min": -0.02969912422815546,
+              "max": 0.036972230343628704,
+              "mean_abs": 0.01268057250616481
+            },
+            "foot_speed_max_change": 2.220446049250313e-16,
+            "contact_height_threshold": 0.029980732941176466,
+            "contact_speed_threshold": 0.19987155294117645,
+            "assumptions": [
+              "Human Foot/Toes names, exact cross-skeleton matches",
+              "Shared units and Y-up world frame; synchronized frames",
+              "Flat stationary ground estimated from all source foot heights",
+              "Heuristic source contacts; constant height alignment only, not IK or foot locking"
+            ],
+            "ground_reduction": "linear percentile 5 over flattened time x all source Foot/Toes joints",
+            "target_speed_on_source_contacts_percent_height_per_second": 27.538902762831775,
+            "export_raw_max_abs": 1.2428893006177777e-06,
+            "export_grounded_max_abs": 1.3908363703657445e-06,
+            "raw_all_frames_lowest_foot_median_percent": 9.355911854631989,
+            "raw_all_frames_min_foot_height_percent": 6.7268621661042785,
+            "grounded_all_frames_lowest_foot_median_percent": -0.34277134264185366,
+            "grounded_all_frames_min_foot_height_percent": -2.9718210311695636
+          }
+        }
+      }
+    },
+    {
+      "file": "dataset-1_run_proud_001.bvh",
+      "evaluation_role": "new_probe_locked_before_this_training",
+      "frames": 141,
+      "height": 0.9993577647058822,
+      "models": {
+        "baseline": {
+          "checkpoint_step": 3250,
+          "metrics": {
+            "original": {
+              "pose_percent": 2.21101875160484,
+              "root_percent": 3.574420606910432
+            },
+            "source_gauge": {
+              "pose_percent": 4.575834304077261,
+              "root_percent": 5.109166778003476
+            },
+            "target_gauge": {
+              "pose_percent": 5.659138889326384,
+              "root_percent": 3.604982399813456
+            },
+            "both_gauge": {
+              "pose_percent": 5.894042646257682,
+              "root_percent": 4.73149718372991
+            }
+          },
+          "grounding": {
+            "status": "aligned",
+            "delta_y": -0.11213193896511961,
+            "ground_y": 0.029989234500370943,
+            "contact_count": 71,
+            "matched_foot_names": [
+              "Foot_L",
+              "Toes_L",
+              "Foot_R",
+              "Toes_R"
+            ],
+            "raw_ground_clearance": {
+              "mean": 0.11633035882297636,
+              "median": 0.11213193896511961,
+              "min": 0.06499024646268337,
+              "max": 0.19670095305148766,
+              "mean_abs": 0.11633035882297636
+            },
+            "corrected_ground_clearance": {
+              "mean": 0.004198419857856781,
+              "median": 0.0,
+              "min": -0.047141692502436244,
+              "max": 0.08456901408636805,
+              "mean_abs": 0.02824918621184227
+            },
+            "foot_speed_max_change": 0.0,
+            "contact_height_threshold": 0.029980732941176466,
+            "contact_speed_threshold": 0.19987155294117645,
+            "assumptions": [
+              "Human Foot/Toes names, exact cross-skeleton matches",
+              "Shared units and Y-up world frame; synchronized frames",
+              "Flat stationary ground estimated from all source foot heights",
+              "Heuristic source contacts; constant height alignment only, not IK or foot locking"
+            ],
+            "ground_reduction": "linear percentile 5 over flattened time x all source Foot/Toes joints",
+            "target_speed_on_source_contacts_percent_height_per_second": 57.39548982009807,
+            "export_raw_max_abs": 1.2229013355846696e-06,
+            "export_grounded_max_abs": 1.3543556890566188e-06,
+            "raw_all_frames_lowest_foot_median_percent": 11.104817256702296,
+            "raw_all_frames_min_foot_height_percent": 6.503201231624036,
+            "grounded_all_frames_lowest_foot_median_percent": -0.11558277672525372,
+            "grounded_all_frames_min_foot_height_percent": -4.717198801803524
+          }
+        },
+        "augmented": {
+          "checkpoint_step": 4000,
+          "metrics": {
+            "original": {
+              "pose_percent": 2.21710531460975,
+              "root_percent": 2.5094362855467103
+            },
+            "source_gauge": {
+              "pose_percent": 2.971533270717791,
+              "root_percent": 3.0368219846311
+            },
+            "target_gauge": {
+              "pose_percent": 3.8613531453732923,
+              "root_percent": 2.572961431994547
+            },
+            "both_gauge": {
+              "pose_percent": 3.843143407328837,
+              "root_percent": 3.192288974471213
+            }
+          },
+          "grounding": {
+            "status": "aligned",
+            "delta_y": -0.09017123953857675,
+            "ground_y": 0.029989234500370943,
+            "contact_count": 71,
+            "matched_foot_names": [
+              "Foot_L",
+              "Toes_L",
+              "Foot_R",
+              "Toes_R"
+            ],
+            "raw_ground_clearance": {
+              "mean": 0.09147293947040258,
+              "median": 0.09017123953857675,
+              "min": 0.054263804037777835,
+              "max": 0.12862418562430986,
+              "mean_abs": 0.09147293947040258
+            },
+            "corrected_ground_clearance": {
+              "mean": 0.0013016999318258326,
+              "median": 0.0,
+              "min": -0.03590743550079892,
+              "max": 0.0384529460857331,
+              "mean_abs": 0.01381806314874034
+            },
+            "foot_speed_max_change": 0.0,
+            "contact_height_threshold": 0.029980732941176466,
+            "contact_speed_threshold": 0.19987155294117645,
+            "assumptions": [
+              "Human Foot/Toes names, exact cross-skeleton matches",
+              "Shared units and Y-up world frame; synchronized frames",
+              "Flat stationary ground estimated from all source foot heights",
+              "Heuristic source contacts; constant height alignment only, not IK or foot locking"
+            ],
+            "ground_reduction": "linear percentile 5 over flattened time x all source Foot/Toes joints",
+            "target_speed_on_source_contacts_percent_height_per_second": 44.12564151005459,
+            "export_raw_max_abs": 1.2892528627600486e-06,
+            "export_grounded_max_abs": 1.2938749767293922e-06,
+            "raw_all_frames_lowest_foot_median_percent": 10.524286915128496,
+            "raw_all_frames_min_foot_height_percent": 5.429867656429131,
+            "grounded_all_frames_lowest_foot_median_percent": 1.5013681243674353,
+            "grounded_all_frames_min_foot_height_percent": -3.593051134331929
+          }
+        }
+      }
+    }
+  ],
+  "note": "Gauges preserve lengths/topology and have exact world-pose reference. Morphology-changing stress target has no paired GT. Constant grounding is postprocessing, not IK."
+}

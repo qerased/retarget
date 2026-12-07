@@ -17,7 +17,11 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('workspace');args=p.parse_args();work=Path(args.workspace)
     manifest=json.loads((work/'manifest.json').read_text());protocol=manifest['protocol']
     out=work/'results';out.mkdir(exist_ok=False);prepared=work/'prepared';prepared.mkdir(exist_ok=True)
-    assert protocol['augmentation'] is False
+    if protocol['augmentation'] not in (False, True):raise ValueError('augmentation must be boolean')
+    if protocol['augmentation']:
+        from experiments.gauge_view import gauge_view
+        from scipy.spatial.transform import Rotation
+        aug_rng=np.random.default_rng(protocol['seed']+1000)
     entries=manifest['entries'];assert len({x['file'] for x in entries})==len(entries)
     assert len({x['raw_sha256'] for x in entries})==len(entries)
     torch.set_num_threads(8);torch.manual_seed(protocol['seed']);rng=np.random.default_rng(protocol['seed'])
@@ -78,10 +82,23 @@ def main():
     validate(0)
     for step in range(1,protocol['steps']+1):
         c=training[int(rng.integers(len(training)))];lo,hi,b,mask=c['windows'][int(rng.integers(len(c['windows'])))];optimizer.zero_grad(set_to_none=True)
-        d,r,_,_=model(b.x,b.pos,b.edge_index,mask=mask)
-        fk,_=fk_for_batch(b,d,quater=False,device='cuda',rotations_fmt='d6');fk=fk-fk[:,:1]
+        target_batch=b
+        target_rotations=c['rotations'][lo:hi]
+        if protocol['augmentation']:
+            j=len(c['a'].parents)
+            def draw_gauge():
+                angles=aug_rng.uniform(-protocol['gauge_degrees'],protocol['gauge_degrees'],(j,3))
+                if aug_rng.random()<protocol['identity_probability']:angles[:]=0
+                return torch.tensor(Rotation.from_euler('XYZ',angles,degrees=True).as_matrix(),dtype=torch.float32,device='cuda')
+            enc=gauge_view(b,c['a'].parents,draw_gauge());dec=gauge_view(b,c['a'].parents,draw_gauge())
+            target_batch=b.clone();target_batch.offsets=dec.offsets;target_batch.pos=dec.pos
+            target_rotations=d6_2_rotmat(dec.target_d6)
+            d,r,_,_=model(enc.x,enc.pos,b.edge_index,rest_pose_decoder=dec.pos,mask=mask)
+        else:
+            d,r,_,_=model(b.x,b.pos,b.edge_index,mask=mask)
+        fk,_=fk_for_batch(target_batch,d,quater=False,device='cuda',rotations_fmt='d6');fk=fk-fk[:,:1]
         dist=torch.linalg.vector_norm(fk-c['positions'][lo:hi],dim=-1)
-        rel=d6_2_rotmat(d).transpose(-1,-2)@c['rotations'][lo:hi]
+        rel=d6_2_rotmat(d).transpose(-1,-2)@target_rotations
         angle=torch.acos(((rel.diagonal(dim1=-2,dim2=-1).sum(-1)-1)/2).clamp(-1+1e-6,1-1e-6)).mean()
         root=torch.linalg.vector_norm(r-c['roots'][lo:hi],dim=-1).mean()
         vel=torch.linalg.vector_norm(torch.diff(fk,dim=0)-torch.diff(c['positions'][lo:hi],dim=0),dim=-1).mean()
