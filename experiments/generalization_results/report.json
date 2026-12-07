@@ -1,0 +1,180 @@
+{
+  "step": 3250,
+  "validation": {
+    "step": 3250,
+    "validation_score": 9.838272372647229,
+    "clips": [
+      {
+        "file": "dataset-1_walk_happy_001.bvh",
+        "frames": 213,
+        "pose_percent": 3.1063116124214196,
+        "root_percent": 7.915539402116015
+      },
+      {
+        "file": "dataset-1_run_happy_001.bvh",
+        "frames": 140,
+        "pose_percent": 2.708376648569188,
+        "root_percent": 5.946317082187837
+      }
+    ],
+    "seconds": 351.2676044884138
+  },
+  "training_seconds": 432.7004237473011,
+  "baseline": {
+    "train": [
+      {
+        "file": "dataset-1_walk_active_001.bvh",
+        "frames": 146,
+        "pose_percent": 17.866937209581433,
+        "root_percent": 114.46237104653767
+      },
+      {
+        "file": "dataset-1_walk_feminine_001.bvh",
+        "frames": 277,
+        "pose_percent": 17.075876367455507,
+        "root_percent": 135.47162389420873
+      },
+      {
+        "file": "dataset-1_run_active_001.bvh",
+        "frames": 72,
+        "pose_percent": 18.813439506909685,
+        "root_percent": 97.5222047554888
+      },
+      {
+        "file": "dataset-1_run_feminine_001.bvh",
+        "frames": 120,
+        "pose_percent": 16.763025239714633,
+        "root_percent": 120.6670509488014
+      },
+      {
+        "file": "dataset-1_bow_active_001.bvh",
+        "frames": 128,
+        "pose_percent": 18.713861129360218,
+        "root_percent": 48.172614340654754
+      },
+      {
+        "file": "dataset-1_bow_feminine_001.bvh",
+        "frames": 218,
+        "pose_percent": 14.397454644777339,
+        "root_percent": 61.18930040789755
+      },
+      {
+        "file": "dataset-1_bye_active_001.bvh",
+        "frames": 185,
+        "pose_percent": 14.193580132366419,
+        "root_percent": 53.959226987818845
+      },
+      {
+        "file": "dataset-1_bye_feminine_001.bvh",
+        "frames": 328,
+        "pose_percent": 13.816222172504421,
+        "root_percent": 60.86017271921557
+      }
+    ],
+    "validation": [
+      {
+        "file": "dataset-1_walk_happy_001.bvh",
+        "frames": 213,
+        "pose_percent": 17.03807317493628,
+        "root_percent": 150.61876208483903
+      },
+      {
+        "file": "dataset-1_run_happy_001.bvh",
+        "frames": 140,
+        "pose_percent": 14.069752422590383,
+        "root_percent": 133.3679574194788
+      }
+    ]
+  },
+  "train_after": [
+    {
+      "file": "dataset-1_walk_active_001.bvh",
+      "frames": 146,
+      "pose_percent": 0.5239710470286736,
+      "root_percent": 1.0089168734164355
+    },
+    {
+      "file": "dataset-1_walk_feminine_001.bvh",
+      "frames": 277,
+      "pose_percent": 0.6310270661899566,
+      "root_percent": 1.3872607125966125
+    },
+    {
+      "file": "dataset-1_run_active_001.bvh",
+      "frames": 72,
+      "pose_percent": 0.47415133783833385,
+      "root_percent": 0.875503330145054
+    },
+    {
+      "file": "dataset-1_run_feminine_001.bvh",
+      "frames": 120,
+      "pose_percent": 0.6900965115355339,
+      "root_percent": 1.1562929243772262
+    },
+    {
+      "file": "dataset-1_bow_active_001.bvh",
+      "frames": 128,
+      "pose_percent": 0.41585002844890523,
+      "root_percent": 0.48105771182367946
+    },
+    {
+      "file": "dataset-1_bow_feminine_001.bvh",
+      "frames": 218,
+      "pose_percent": 0.5108623654393839,
+      "root_percent": 0.5345019416985791
+    },
+    {
+      "file": "dataset-1_bye_active_001.bvh",
+      "frames": 185,
+      "pose_percent": 0.5292633802869929,
+      "root_percent": 0.37330494186152957
+    },
+    {
+      "file": "dataset-1_bye_feminine_001.bvh",
+      "frames": 328,
+      "pose_percent": 0.43857031115160333,
+      "root_percent": 0.5181815338703176
+    }
+  ],
+  "test_before": [
+    {
+      "file": "dataset-1_walk_normal_001.bvh",
+      "frames": 195,
+      "pose_percent": 17.204900469213932,
+      "root_percent": 126.91906349585393
+    },
+    {
+      "file": "dataset-1_run_normal_001.bvh",
+      "frames": 24,
+      "pose_percent": 19.11153930098808,
+      "root_percent": 86.66754594648826
+    },
+    {
+      "file": "dataset-1_dance-short_normal_001.bvh",
+      "frames": 1901,
+      "pose_percent": 17.652249430411178,
+      "root_percent": 69.15160435570759
+    }
+  ],
+  "test_after": [
+    {
+      "file": "dataset-1_walk_normal_001.bvh",
+      "frames": 195,
+      "pose_percent": 1.6122331728855284,
+      "root_percent": 2.427276072270207
+    },
+    {
+      "file": "dataset-1_run_normal_001.bvh",
+      "frames": 24,
+      "pose_percent": 3.2169277041669893,
+      "root_percent": 4.559046999633813
+    },
+    {
+      "file": "dataset-1_dance-short_normal_001.bvh",
+      "frames": 1901,
+      "pose_percent": 9.029280530074038,
+      "root_percent": 6.993499660559093
+    }
+  ],
+  "retarget": "synthetic altered humanoid, no ground truth"
+}

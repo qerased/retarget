@@ -1,0 +1,7 @@
+{
+  "assumption": "shared source-derived ground plane; descriptive diagnostic, not paired retarget accuracy",
+  "source_ground_estimate": 0.029711198222115306,
+  "source_rest_height": 0.9993577647058822,
+  "source_median_lowest_foot_height_percent": 0.027875823750200146,
+  "retarget_median_lowest_foot_height_percent": 9.513324872477012
+}

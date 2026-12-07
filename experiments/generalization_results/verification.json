@@ -1,0 +1,35 @@
+[
+  {
+    "file": "dataset-1_walk_normal_001.bvh",
+    "checkpoint_reload_pass": true,
+    "pose_percent": 1.6122332388194542,
+    "pose_frame_p95_percent": 2.2682002845091866,
+    "bvh_fk_max_abs": {
+      "source": 2.204309185016573e-06,
+      "reconstruction": 2.1254632965594933e-06,
+      "retargeted": 1.4423723619927387e-06
+    }
+  },
+  {
+    "file": "dataset-1_run_normal_001.bvh",
+    "checkpoint_reload_pass": true,
+    "pose_percent": 3.2169270562496357,
+    "pose_frame_p95_percent": 4.649376504482323,
+    "bvh_fk_max_abs": {
+      "source": 1.8718807354156652e-06,
+      "reconstruction": 2.0003822095160384e-06,
+      "retargeted": 1.3048671320126104e-06
+    }
+  },
+  {
+    "file": "dataset-1_dance-short_normal_001.bvh",
+    "checkpoint_reload_pass": true,
+    "pose_percent": 9.02928118182605,
+    "pose_frame_p95_percent": 16.885810683671977,
+    "bvh_fk_max_abs": {
+      "source": 2.1854664724180184e-06,
+      "reconstruction": 2.213197585823612e-06,
+      "retargeted": 1.3783744832046585e-06
+    }
+  }
+]

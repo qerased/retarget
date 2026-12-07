@@ -1,0 +1,95 @@
+{
+  "revision": "74ead3ba1ae4696404e6086233779f60de8bf9ef",
+  "entries": [
+    {
+      "file": "dataset-1_walk_active_001.bvh",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_walk_active_001.bvh",
+      "raw_sha256": "df0d24edcaba9dd768c0efb7b5f378316e1b2cc25922c2332b420f3f5eaf1487"
+    },
+    {
+      "file": "dataset-1_walk_feminine_001.bvh",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_walk_feminine_001.bvh",
+      "raw_sha256": "6bec50f7b5f541cd54e9691e571d5505133a50623abfef9ba3ba3ee788a33eb3"
+    },
+    {
+      "file": "dataset-1_run_active_001.bvh",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_run_active_001.bvh",
+      "raw_sha256": "390f6b4491760bbd0882bb7e9daf1b728a4fa8caeca851f60181a5f5cdc2260c"
+    },
+    {
+      "file": "dataset-1_run_feminine_001.bvh",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_run_feminine_001.bvh",
+      "raw_sha256": "27c9e6b67e7da608613917dc7c44776634fbfc47673851df70a4b0a674d85ce0"
+    },
+    {
+      "file": "dataset-1_bow_active_001.bvh",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_bow_active_001.bvh",
+      "raw_sha256": "dfca1bec17dbb0d9b105fb48d2ac35cd43961689704a1015694ddc66e05dac49"
+    },
+    {
+      "file": "dataset-1_bow_feminine_001.bvh",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_bow_feminine_001.bvh",
+      "raw_sha256": "0f701a2df34d251d03a5f1310d90a8c5394745021ecc708d4f90cb3cc76f957f"
+    },
+    {
+      "file": "dataset-1_bye_active_001.bvh",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_bye_active_001.bvh",
+      "raw_sha256": "8b8dfe1ff3041614c610a61df00eb704e24aa120a12c5721f217e3f15e864a8b"
+    },
+    {
+      "file": "dataset-1_bye_feminine_001.bvh",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_bye_feminine_001.bvh",
+      "raw_sha256": "893483a1a0911d12db91e2820c53d27957360de60d76fc1993903263e7952012"
+    },
+    {
+      "file": "dataset-1_walk_happy_001.bvh",
+      "split": "validation",
+      "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_walk_happy_001.bvh",
+      "raw_sha256": "ac866d76d00134492e07583aaae68c2d42dd1b295ca57681c49b55848411815c"
+    },
+    {
+      "file": "dataset-1_run_happy_001.bvh",
+      "split": "validation",
+      "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_run_happy_001.bvh",
+      "raw_sha256": "fa7d080e56a9578385a90efa2ffd316a3bf71a92e9401f17f0ce58de91b2311f"
+    },
+    {
+      "file": "dataset-1_walk_normal_001.bvh",
+      "split": "test",
+      "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_walk_normal_001.bvh",
+      "raw_sha256": "5764cebc2fedabf287880a7f25cb06753e1679675a02a6f033998de041ba8032"
+    },
+    {
+      "file": "dataset-1_run_normal_001.bvh",
+      "split": "test",
+      "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_run_normal_001.bvh",
+      "raw_sha256": "93cbc794bf178ce7d98a1a95efdee52699b4c0cdfcd9ec619f7ae9ec7bda024f"
+    },
+    {
+      "file": "dataset-1_dance-short_normal_001.bvh",
+      "split": "test",
+      "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_dance-short_normal_001.bvh",
+      "raw_sha256": "a9bef1cd697e4274bc1e773c2eb30f9b2c525f1fd57deaf788a6f63ce87fa63f"
+    }
+  ],
+  "protocol": {
+    "steps": 4000,
+    "lr": 0.0001,
+    "seed": 42,
+    "batch_size": 32,
+    "initialization": "published best model, not single-clip-finetuned",
+    "augmentation": false,
+    "selection": "minimum validation clip-macro mean of pose_percent_height + root_percent_height; evaluate each250steps; test only after selection",
+    "limits": "clip-level split; common source rig; unknown author pretraining overlap; synthetic target only",
+    "objective": "same reduced single-clip diagnostic: position100, root_children100, geodesic5, root10, velocity1",
+    "target": "arms1.4 legs0.8 torso1.2 Chest removed (21 to20); no paired ground truth"
+  }
+}
