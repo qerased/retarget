@@ -1,0 +1,9 @@
+{
+  "target_positions_vs_boneviz_max_abs": 4.129033018274164e-09,
+  "target_joints": 58,
+  "checked_exports": 8,
+  "export_max_abs": 3.4076770242252863e-06,
+  "checked_video_count": 4,
+  "video_check": "ffmpeg full decode on Thor; exit0",
+  "no_new_training": true
+}

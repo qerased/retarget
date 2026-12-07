@@ -1,0 +1,30 @@
+[
+  {
+    "pair": "dog_mocap_to_pig",
+    "source_root_span": [
+      0.6640827111474719,
+      0.14807646455666335,
+      13.104448719885209
+    ],
+    "pig_root_span": [
+      0.3952469900250435,
+      0.31370799243450165,
+      6.619562864303589
+    ],
+    "same_source_reconstruction_and_checkpoint_as_horse": true
+  },
+  {
+    "pair": "dog_idle_to_pig",
+    "source_root_span": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pig_root_span": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "same_source_reconstruction_and_checkpoint_as_horse": true
+  }
+]
