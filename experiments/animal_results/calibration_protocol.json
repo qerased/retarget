@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "steps": 1500,
+  "batch_size": 32,
+  "lr": 0.0001,
+  "weights": {
+    "pose": 100,
+    "root_children": 100,
+    "rotation": 5,
+    "root": 10,
+    "velocity": 1
+  },
+  "augmentation": false,
+  "selection": "lowest macro pose+root error on these SAME fitted clips; no validation/test",
+  "files": {
+    "dog_mocap.bvh": "b7f7c3016f7751772ff8506cd877a1d042beac7edf4fa70c92051a90a1413a62",
+    "dog_idle.bvh": "2ea14be0548dc5bca90c6e9f3964e90cfdbe3b9307a47b0cb5ba54a836255d76",
+    "horse_feetup.bvh": "187b96ba90f21e6dca7d1695a5a1348d61c14bfbdd6ef54b7d87334f9b751e35"
+  },
+  "initial_sha256": "e9dd89a7a896104e6d1dd0b157576b934149ae2c157ca9c66f0f2375a7d24433",
+  "normalization": "same as zero-shot pilot; no centering/resampling/contact correction"
+}

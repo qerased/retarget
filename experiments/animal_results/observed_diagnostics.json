@@ -1,0 +1,92 @@
+[
+  {
+    "case": "results/dog_mocap_to_horse__published",
+    "source_max_world_frame_delta": 0.1685151162413363,
+    "source_max_pose_frame_delta": 0.10584470938546175,
+    "source_root_span": [
+      0.6640827111474719,
+      0.14807646455666335,
+      13.104448719885209
+    ],
+    "target_root_span": [
+      0.8681709617376328,
+      0.6250469796359539,
+      1.6310854256153107
+    ]
+  },
+  {
+    "case": "results/dog_mocap_to_horse__human_gauge",
+    "source_max_world_frame_delta": 0.1685151162413363,
+    "source_max_pose_frame_delta": 0.10584470938546175,
+    "source_root_span": [
+      0.6640827111474719,
+      0.14807646455666335,
+      13.104448719885209
+    ],
+    "target_root_span": [
+      0.7177751064300537,
+      0.35441407561302185,
+      4.910183668136597
+    ]
+  },
+  {
+    "case": "results/dog_idle_to_horse__published",
+    "source_max_world_frame_delta": 0.0,
+    "source_max_pose_frame_delta": 0.0,
+    "source_root_span": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_root_span": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "case": "results/dog_idle_to_horse__human_gauge",
+    "source_max_world_frame_delta": 0.0,
+    "source_max_pose_frame_delta": 0.0,
+    "source_root_span": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_root_span": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "case": "fit_results/dog_mocap_to_horse__animal_fit",
+    "source_max_world_frame_delta": 0.1685151162413363,
+    "source_max_pose_frame_delta": 0.10584470938546175,
+    "source_root_span": [
+      0.6640827111474719,
+      0.14807646455666335,
+      13.104448719885209
+    ],
+    "target_root_span": [
+      0.419694185256958,
+      0.3436632305383682,
+      8.27029037475586
+    ]
+  },
+  {
+    "case": "fit_results/dog_idle_to_horse__animal_fit",
+    "source_max_world_frame_delta": 0.0,
+    "source_max_pose_frame_delta": 0.0,
+    "source_root_span": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_root_span": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+]

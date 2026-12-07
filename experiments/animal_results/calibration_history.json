@@ -1,0 +1,354 @@
+[
+  {
+    "step": 0,
+    "score": 170.47686958312988,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 42.846839904785156,
+        "root_percent_extent": 297.80303955078125
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 21.817380905151367,
+        "root_percent_extent": 56.67204284667969
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 33.72274398803711,
+        "root_percent_extent": 58.56856155395508
+      }
+    ],
+    "seconds": 0.7087940122000873
+  },
+  {
+    "step": 100,
+    "score": 46.39207887649536,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 28.51392364501953,
+        "root_percent_extent": 94.63334655761719
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 1.1318738460540771,
+        "root_percent_extent": 4.063519477844238
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 7.568150043487549,
+        "root_percent_extent": 3.265423059463501
+      }
+    ],
+    "seconds": 15.81317041395232
+  },
+  {
+    "step": 200,
+    "score": 30.950851559638977,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 14.797931671142578,
+        "root_percent_extent": 45.1397590637207
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 1.3935707807540894,
+        "root_percent_extent": 10.941692352294922
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 7.073424816131592,
+        "root_percent_extent": 13.506175994873047
+      }
+    ],
+    "seconds": 30.947630249895155
+  },
+  {
+    "step": 300,
+    "score": 35.796898086865745,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 13.671116828918457,
+        "root_percent_extent": 61.64486312866211
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 1.5272666215896606,
+        "root_percent_extent": 13.011613845825195
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 6.695916652679443,
+        "root_percent_extent": 10.839917182922363
+      }
+    ],
+    "seconds": 46.19734369823709
+  },
+  {
+    "step": 400,
+    "score": 25.371248245239258,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 11.195241928100586,
+        "root_percent_extent": 50.40671157836914
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 0.5591995716094971,
+        "root_percent_extent": 4.441348552703857
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 6.167496204376221,
+        "root_percent_extent": 3.3437469005584717
+      }
+    ],
+    "seconds": 60.84961422206834
+  },
+  {
+    "step": 500,
+    "score": 16.90655694405238,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 8.685532569885254,
+        "root_percent_extent": 28.421092987060547
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 0.35742026567459106,
+        "root_percent_extent": 3.050259828567505
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 5.815186023712158,
+        "root_percent_extent": 4.39017915725708
+      }
+    ],
+    "seconds": 75.55222717719153
+  },
+  {
+    "step": 600,
+    "score": 25.18109420935313,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 7.513772010803223,
+        "root_percent_extent": 55.80046844482422
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 1.2771153450012207,
+        "root_percent_extent": 1.3733128309249878
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 5.8485565185546875,
+        "root_percent_extent": 3.73005747795105
+      }
+    ],
+    "seconds": 90.93171469913796
+  },
+  {
+    "step": 700,
+    "score": 19.236696541309357,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 6.062897682189941,
+        "root_percent_extent": 38.001136779785156
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 0.42633312940597534,
+        "root_percent_extent": 3.6152608394622803
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 5.585816860198975,
+        "root_percent_extent": 4.018644332885742
+      }
+    ],
+    "seconds": 105.739983829204
+  },
+  {
+    "step": 800,
+    "score": 14.884893635908762,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 5.571168899536133,
+        "root_percent_extent": 22.937847137451172
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 0.842047393321991,
+        "root_percent_extent": 5.062095642089844
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 5.189068794250488,
+        "root_percent_extent": 5.05245304107666
+      }
+    ],
+    "seconds": 120.03338696528226
+  },
+  {
+    "step": 900,
+    "score": 7.934901813666026,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 5.386438369750977,
+        "root_percent_extent": 10.067948341369629
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 0.409623920917511,
+        "root_percent_extent": 1.0502166748046875
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 5.237992763519287,
+        "root_percent_extent": 1.6524853706359863
+      }
+    ],
+    "seconds": 135.1835717363283
+  },
+  {
+    "step": 1000,
+    "score": 6.570449541012446,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 4.259829044342041,
+        "root_percent_extent": 7.441713809967041
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 0.318917453289032,
+        "root_percent_extent": 0.41304031014442444
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 5.039887428283691,
+        "root_percent_extent": 2.2379605770111084
+      }
+    ],
+    "seconds": 149.7768784048967
+  },
+  {
+    "step": 1100,
+    "score": 8.456382840871811,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 4.011541366577148,
+        "root_percent_extent": 14.671052932739258
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 0.48658427596092224,
+        "root_percent_extent": 0.5547506809234619
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 4.820391654968262,
+        "root_percent_extent": 0.8248276114463806
+      }
+    ],
+    "seconds": 164.21841001091525
+  },
+  {
+    "step": 1200,
+    "score": 5.000059127807617,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 3.7617440223693848,
+        "root_percent_extent": 5.207996368408203
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 0.293066143989563,
+        "root_percent_extent": 0.3577800989151001
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 4.60376501083374,
+        "root_percent_extent": 0.7758257389068604
+      }
+    ],
+    "seconds": 179.13410293823108
+  },
+  {
+    "step": 1300,
+    "score": 4.670053790012996,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 3.63047456741333,
+        "root_percent_extent": 4.731872081756592
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 0.2792809307575226,
+        "root_percent_extent": 0.17106503248214722
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 4.488208293914795,
+        "root_percent_extent": 0.7092604637145996
+      }
+    ],
+    "seconds": 195.5001478730701
+  },
+  {
+    "step": 1400,
+    "score": 4.403130958477656,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 3.5557315349578857,
+        "root_percent_extent": 4.0520830154418945
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 0.28731638193130493,
+        "root_percent_extent": 0.25703826546669006
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 4.3538432121276855,
+        "root_percent_extent": 0.7033804655075073
+      }
+    ],
+    "seconds": 210.48193062189966
+  },
+  {
+    "step": 1500,
+    "score": 4.233146734535694,
+    "clips": [
+      {
+        "file": "dog_mocap.bvh",
+        "pose_percent_extent": 3.516702651977539,
+        "root_percent_extent": 3.8421969413757324
+      },
+      {
+        "file": "dog_idle.bvh",
+        "pose_percent_extent": 0.27909648418426514,
+        "root_percent_extent": 0.084104023873806
+      },
+      {
+        "file": "horse_feetup.bvh",
+        "pose_percent_extent": 4.317175388336182,
+        "root_percent_extent": 0.6601647138595581
+      }
+    ],
+    "seconds": 225.14850712800398
+  }
+]

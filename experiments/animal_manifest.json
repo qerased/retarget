@@ -1,0 +1,41 @@
+{
+  "inputs": {
+    "dog_idle.bvh": {
+      "url": "https://huggingface.co/datasets/kehong/MoCapAnythingV2-data-sample/resolve/1a0a2db97229c797b0cd5964f4fb1b1436490aae/zoo1030/bvh/Dog%23Dog-Idle/y0.bvh",
+      "sha256": "2ea14be0548dc5bca90c6e9f3964e90cfdbe3b9307a47b0cb5ba54a836255d76",
+      "license_note": "Research sample; underlying Truebones terms retained, not freely redistributable claim"
+    },
+    "horse_feetup.bvh": {
+      "url": "https://huggingface.co/datasets/kehong/MoCapAnythingV2-data-sample/resolve/1a0a2db97229c797b0cd5964f4fb1b1436490aae/zoo1030/bvh/Horse%23HorseALL-FeetUp/y0.bvh",
+      "sha256": "187b96ba90f21e6dca7d1695a5a1348d61c14bfbdd6ef54b7d87334f9b751e35",
+      "license_note": "Research sample; underlying Truebones terms retained, not freely redistributable claim"
+    },
+    "dog_mocap.bvh": {
+      "url": "https://starke-consult.de/AI4Animation/SIGGRAPH_2018/MotionCapture.zip",
+      "member": "D1_010_KAN01_002.bvh",
+      "archive_sha256": "0ecd909b673cfca5e20c3f568376dcf27d7da3bd153957c2b034d95af366132a",
+      "sha256": "b7f7c3016f7751772ff8506cd877a1d042beac7edf4fa70c92051a90a1413a62",
+      "license_note": "AI4Animation CC BY-NC4.0, Sebastian Starke et al."
+    }
+  },
+  "pairs": [
+    {
+      "id": "dog_mocap_to_horse",
+      "source": "dog_mocap.bvh",
+      "target": "horse_feetup.bvh",
+      "source_label": "Dog mocap",
+      "target_label": "Horse",
+      "start": 0,
+      "frames": 155
+    },
+    {
+      "id": "dog_idle_to_horse",
+      "source": "dog_idle.bvh",
+      "target": "horse_feetup.bvh",
+      "source_label": "Dog idle",
+      "target_label": "Horse",
+      "start": 0,
+      "frames": 91
+    }
+  ]
+}
