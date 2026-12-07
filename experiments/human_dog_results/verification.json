@@ -1,0 +1,8 @@
+{
+  "cases": 6,
+  "exports_checked": 24,
+  "export_max_abs": 1.8640614269926914e-06,
+  "videos": 12,
+  "video_validation": "ffmpeg full decode on Thor, all exit0",
+  "no_new_training": true
+}

@@ -1,0 +1,31 @@
+{
+  "inputs": {
+    "dog_run.bvh": {
+      "sha256": "b7f7c3016f7751772ff8506cd877a1d042beac7edf4fa70c92051a90a1413a62",
+      "local_provenance": "docs/iteration_03/animals_thor/inputs/dog_mocap.bvh"
+    },
+    "human_run.bvh": {
+      "sha256": "1f1e6b7b7e85a1bf424ab1682b86308f80a2288c8ee9ff121f00a8f5c61c4abc",
+      "local_provenance": "docs/iteration_03/gauge_contacts_thor/results/dataset-1_run_proud_001/source.bvh"
+    }
+  },
+  "pairs": [
+    {
+      "id": "dog_run_to_human",
+      "source": "dog_run.bvh",
+      "target": "human_run.bvh",
+      "source_label": "Dog run",
+      "target_label": "Human",
+      "frames": 155
+    },
+    {
+      "id": "human_run_to_dog",
+      "source": "human_run.bvh",
+      "target": "dog_run.bvh",
+      "source_label": "Human run",
+      "target_label": "Dog",
+      "frames": 141
+    }
+  ],
+  "protocol_note": "Two reciprocal transfers; unchanged published/human-gauge/animal-calibrated checkpoints; no training or manual limb mapping; no contact correction. Human source is exported prepared Bandai run_proud, dog source AI4Animation."
+}
