@@ -1,0 +1,50 @@
+[
+  {
+    "run": "scratch-01",
+    "init": "scratch",
+    "lr": 0.001,
+    "best": {
+      "step": 1000,
+      "pose_percent_height": 9.997263235694483,
+      "root_percent_height": 179.4336070302917,
+      "seconds": 113.79367143893614,
+      "gpu_peak_allocated_mb": 88.232421875
+    },
+    "seconds": 246.2426185151562,
+    "gate_pass": false,
+    "weights_sha256": "24d715a7e3e11234ae0e779d986140955bdefd44188e1128aa8beab0a48dc970",
+    "runner_sha256": "48a3b47fc5a84086f239ceb5f6235557e7ad8bef9597894c9e8a81348b933ab3"
+  },
+  {
+    "run": "scratch-lr-low",
+    "init": "scratch",
+    "lr": 0.0001,
+    "best": {
+      "step": 2000,
+      "pose_percent_height": 2.3077646482017817,
+      "root_percent_height": 1.167152041654054,
+      "seconds": 275.7284808452241,
+      "gpu_peak_allocated_mb": 88.232421875
+    },
+    "seconds": 276.14001148333773,
+    "gate_pass": false,
+    "weights_sha256": "fd87df39e888efcea4d6f371ae76e348f64e3970906e0f64e8a7c4cfc428e9ae",
+    "runner_sha256": "c3bab84307e5c4bc647d73b1694404d66a5eff62a2bf3cb822c2e76c782cccb2"
+  },
+  {
+    "run": "finetune-lr-low",
+    "init": "pretrained",
+    "lr": 0.0001,
+    "best": {
+      "step": 1900,
+      "pose_percent_height": 0.2940748981655191,
+      "root_percent_height": 0.4114381742337999,
+      "seconds": 242.66148460423574,
+      "gpu_peak_allocated_mb": 88.232421875
+    },
+    "seconds": 243.0013911142014,
+    "gate_pass": true,
+    "weights_sha256": "9249fbcdcda7c27a5f16e4862a6ea5262f1b8f6edc8317f8ce364eb84bb9481f",
+    "runner_sha256": "c3bab84307e5c4bc647d73b1694404d66a5eff62a2bf3cb822c2e76c782cccb2"
+  }
+]
